@@ -1,0 +1,2176 @@
+{
+ "note": "SAPC blind spots: (input, security signal) pairs with a functional SPV path input -> signal that no included assertion watches (W = no_path for all). Exact (Lemma 3). A module with status 'no_assertion_evaluated' lists no blind spots, because nothing was measured.",
+ "calibration": "passed",
+ "modules": {
+  "cf": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "branch_set_i",
+     "signal": "branch_set_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "controller_run_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "csr_mstatus_mie_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "debug_csr_save_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "debug_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irqs_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "exc_cause_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "irq_pending_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "jump_set_i",
+     "signal": "jump_set_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "ready_wb_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "branch_set_i",
+    "controller_run_o",
+    "csr_mstatus_mie_i",
+    "debug_csr_save_o",
+    "debug_mode_o",
+    "exc_cause_o",
+    "irq_pending_i",
+    "jump_set_i",
+    "ready_wb_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "csr": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "csr_op_en_i",
+     "signal": "csr_op_en_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "csr_op_en_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "do": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "branch_set_i",
+     "signal": "branch_set_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "debug_single_step_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "ebrk_insn_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "instr_bp_taken_i",
+     "signal": "instr_bp_taken_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "jump_set_i",
+     "signal": "jump_set_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "pc_id_i",
+     "signal": "pc_id_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "priv_mode_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "branch_set_i",
+    "debug_single_step_i",
+    "ebrk_insn_i",
+    "instr_bp_taken_i",
+    "jump_set_i",
+    "pc_id_i",
+    "priv_mode_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "eti": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "csr_mstatus_mie_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "exc_pc_mux_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_i",
+     "signal": "instr_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "irq_nm_ext_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "irq_pending_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "irqs_i",
+     "signal": "irqs_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "load_err_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "mem_resp_intg_err_i",
+     "signal": "mem_resp_intg_err_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "mret_insn_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "nmi_mode_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "pc_id_i",
+     "signal": "pc_id_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "priv_mode_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "store_err_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "csr_mstatus_mie_i",
+    "exc_pc_mux_o",
+    "handle_irq",
+    "instr_i",
+    "irq_nm_ext_i",
+    "irq_pending_i",
+    "irqs_i",
+    "load_err_i",
+    "mem_resp_intg_err_i",
+    "mret_insn_i",
+    "nmi_mode_o",
+    "pc_id_i",
+    "priv_mode_i",
+    "store_err_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "ie": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "instr_valid_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_alu_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "branch_decision_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_c_insn_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "pc_id_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ex_valid_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_resp_valid_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_tw_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_csr_insn_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_ind_timing_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_addr_incr_req_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_addr_last_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_load_err_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_store_err_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "rf_rdata_a_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "alu_operand_a_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_alu_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_is_compressed_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "branch_decision_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_c_insn_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ex_valid_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_resp_valid_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_tw_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_csr_insn_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_ind_timing_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_addr_incr_req_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_load_err_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_store_err_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "rf_rdata_b_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "alu_operand_b_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_alu_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "branch_decision_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_c_insn_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ex_valid_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_resp_valid_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_tw_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_csr_insn_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_ind_timing_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_load_err_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_store_err_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "alu_operator_ex_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_alu_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "branch_decision_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_c_insn_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ex_valid_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_resp_valid_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_tw_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_csr_insn_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_ind_timing_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_load_err_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_store_err_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "en_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_alu_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "branch_decision_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_c_insn_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ex_valid_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_resp_valid_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_tw_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_csr_insn_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_ind_timing_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_load_err_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_store_err_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "id_in_ready_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_rdata_i",
+     "signal": "instr_rdata_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "ready_wb_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "alu_operand_a_ex_o",
+    "alu_operand_b_ex_o",
+    "alu_operator_ex_o",
+    "en_wb_o",
+    "id_in_ready_o",
+    "instr_rdata_i",
+    "ready_wb_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "ie_ex": {
+   "status": "evaluated",
+   "blind_spots": [],
+   "signals_never_watched": [],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "ma": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "adder_result_ex_i",
+     "signal": "adder_result_ex_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "data_gnt_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_rvalid_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_pmp_err_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_type_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_req_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "adder_result_ex_i",
+     "signal": "data_req_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_we_i",
+     "signal": "data_we_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_gnt_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_rvalid_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_pmp_err_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "data_rdata_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_we_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_type_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_sign_ext_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_req_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "adder_result_ex_i",
+     "signal": "lsu_rdata_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "lsu_req_i",
+     "signal": "lsu_req_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "lsu_sign_ext_i",
+     "signal": "lsu_sign_ext_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "lsu_type_i",
+     "signal": "lsu_type_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "lsu_we_i",
+     "signal": "lsu_we_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "adder_result_ex_i",
+    "data_req_o",
+    "data_we_o",
+    "lsu_rdata_o",
+    "lsu_req_i",
+    "lsu_sign_ext_i",
+    "lsu_type_i",
+    "lsu_we_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "mt": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "csr_mstatus_mie_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "debug_req_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "handle_irq",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "illegal_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ecall_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "dret_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "wfi_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ebrk_insn_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pipe_flush_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_valid_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_fetch_err_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "instr_exec_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "load_err_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "store_err_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_mstatus_mie_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_nm_ext_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_req_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_single_step_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreakm_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "debug_ebreaku_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "trigger_match_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_id_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "stall_wb_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "ready_wb_i",
+     "signal": "id_exception_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "irq_pending_i",
+     "signal": "irq_pending_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "mret_insn_i",
+     "signal": "mret_insn_i",
+     "signal_kind": "input"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "priv_mode_i",
+     "signal_kind": "input"
+    }
+   ],
+   "signals_never_watched": [
+    "csr_mstatus_mie_i",
+    "debug_req_i",
+    "handle_irq",
+    "id_exception_o",
+    "irq_pending_i",
+    "mret_insn_i",
+    "priv_mode_i"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "pmp": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "pmp_req_type_i",
+     "signal": "u_dut.pmp_req_type_i",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pmp_cfg_i",
+     "signal": "u_dut.region_basic_perm_check",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "pmp_req_type_i",
+     "signal": "u_dut.region_basic_perm_check",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pmp_cfg_i",
+     "signal": "u_dut.region_perm_check",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "csr_pmp_mseccfg_i",
+     "signal": "u_dut.region_perm_check",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "priv_mode_i",
+     "signal": "u_dut.region_perm_check",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "pmp_req_type_i",
+     "signal": "u_dut.region_perm_check",
+     "signal_kind": "driven"
+    }
+   ],
+   "signals_never_watched": [
+    "u_dut.pmp_req_type_i",
+    "u_dut.region_basic_perm_check",
+    "u_dut.region_perm_check"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  },
+  "ru": {
+   "status": "evaluated",
+   "blind_spots": [
+    {
+     "input": "rf_we_id_i",
+     "signal": "rf_we_wb_o",
+     "signal_kind": "driven"
+    },
+    {
+     "input": "rf_we_lsu_i",
+     "signal": "rf_we_wb_o",
+     "signal_kind": "driven"
+    }
+   ],
+   "signals_never_watched": [
+    "rf_we_wb_o"
+   ],
+   "undecided_pairs": 0,
+   "q1_undecided_pairs": 0
+  }
+ }
+}

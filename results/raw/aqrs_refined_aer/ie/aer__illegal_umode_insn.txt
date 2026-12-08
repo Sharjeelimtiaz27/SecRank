@@ -1,0 +1,32 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+-------------------------------------------------------------------------------------------------------------------
+       Name                                                       |    Result    |  Engine  |  Bound  |  Time    
+-------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]--------------------------------------------------------------------------------------------------
+[1]   ibex_id_stage.u_spec.spec_P_rtype_writes                         proven          Hp     Infinite    0.005 s      
+[2]   ibex_id_stage.u_spec.spec_P_rtype_writes:precondition1           covered         N             4    0.001 s      
+[3]   ibex_id_stage.u_spec.spec_D_store_rs2                            proven          PRE    Infinite    0.000 s      
+[4]   ibex_id_stage.u_spec.spec_D_store_rs2:precondition1              covered         Hp            4    0.057 s      
+[5]   ibex_id_stage.u_spec.spec_A_ill_zero                             proven          Hp     Infinite    0.006 s      
+[6]   ibex_id_stage.u_spec.spec_A_ill_zero:precondition1               covered         Hp            1    0.008 s      
+[7]   ibex_id_stage.u_spec.spec_A_ill_ones                             proven          Hp     Infinite    0.006 s      
+[8]   ibex_id_stage.u_spec.spec_A_ill_ones:precondition1               covered         PRE           1    0.000 s      
+[9]   ibex_id_stage.u_spec.spec_A_ill_mret                             cex             Hp            1    0.019 s      
+[10]  ibex_id_stage.u_spec.spec_A_ill_mret:precondition1               covered         Hp            1    0.019 s      
+[11]  ibex_id_stage.u_spec.spec_A_ill_dret                             proven          Hp     Infinite    0.006 s      
+[12]  ibex_id_stage.u_spec.spec_A_ill_dret:precondition1               covered         Hp            1    0.029 s      
+[13]  ibex_id_stage.u_spec.spec_A_ill_wfi_tw                           cex             Hp            1    0.038 s      
+[14]  ibex_id_stage.u_spec.spec_A_ill_wfi_tw:precondition1             covered         Hp            1    0.038 s      
+[15]  ibex_id_stage.u_spec.spec_A_ill_csr                              proven          Hp     Infinite    0.007 s      
+[16]  ibex_id_stage.u_spec.spec_A_ill_csr:precondition1                covered         PRE           1    0.000 s      

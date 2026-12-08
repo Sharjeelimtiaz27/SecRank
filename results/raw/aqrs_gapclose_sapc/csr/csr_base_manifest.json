@@ -1,0 +1,1033 @@
+{
+ "session": "csr_base",
+ "module": "csr",
+ "kind": "base",
+ "cut_signal": "",
+ "cut_kind": "",
+ "stopat": [],
+ "queries": [
+  {
+   "name": "sapc_q1_00001",
+   "q": "Q1",
+   "src": "hart_id_i",
+   "dst": "csr_rdata_o",
+   "i": "hart_id_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00002",
+   "q": "Q1",
+   "src": "csr_mtvec_init_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_mtvec_init_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00003",
+   "q": "Q1",
+   "src": "boot_addr_i",
+   "dst": "csr_rdata_o",
+   "i": "boot_addr_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00004",
+   "q": "Q1",
+   "src": "csr_access_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_access_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00005",
+   "q": "Q1",
+   "src": "csr_addr_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_addr_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00006",
+   "q": "Q1",
+   "src": "csr_wdata_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_wdata_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00007",
+   "q": "Q1",
+   "src": "csr_op_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_op_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00008",
+   "q": "Q1",
+   "src": "csr_op_en_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_op_en_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00009",
+   "q": "Q1",
+   "src": "irq_software_i",
+   "dst": "csr_rdata_o",
+   "i": "irq_software_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00010",
+   "q": "Q1",
+   "src": "irq_timer_i",
+   "dst": "csr_rdata_o",
+   "i": "irq_timer_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00011",
+   "q": "Q1",
+   "src": "irq_external_i",
+   "dst": "csr_rdata_o",
+   "i": "irq_external_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00012",
+   "q": "Q1",
+   "src": "irq_fast_i",
+   "dst": "csr_rdata_o",
+   "i": "irq_fast_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00013",
+   "q": "Q1",
+   "src": "nmi_mode_i",
+   "dst": "csr_rdata_o",
+   "i": "nmi_mode_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00014",
+   "q": "Q1",
+   "src": "debug_mode_i",
+   "dst": "csr_rdata_o",
+   "i": "debug_mode_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00015",
+   "q": "Q1",
+   "src": "debug_mode_entering_i",
+   "dst": "csr_rdata_o",
+   "i": "debug_mode_entering_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00016",
+   "q": "Q1",
+   "src": "debug_cause_i",
+   "dst": "csr_rdata_o",
+   "i": "debug_cause_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00017",
+   "q": "Q1",
+   "src": "debug_csr_save_i",
+   "dst": "csr_rdata_o",
+   "i": "debug_csr_save_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00018",
+   "q": "Q1",
+   "src": "pc_if_i",
+   "dst": "csr_rdata_o",
+   "i": "pc_if_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00019",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "csr_rdata_o",
+   "i": "pc_id_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00020",
+   "q": "Q1",
+   "src": "pc_wb_i",
+   "dst": "csr_rdata_o",
+   "i": "pc_wb_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00021",
+   "q": "Q1",
+   "src": "ic_scr_key_valid_i",
+   "dst": "csr_rdata_o",
+   "i": "ic_scr_key_valid_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00022",
+   "q": "Q1",
+   "src": "csr_save_if_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_save_if_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00023",
+   "q": "Q1",
+   "src": "csr_save_id_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_save_id_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00024",
+   "q": "Q1",
+   "src": "csr_save_wb_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_save_wb_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00025",
+   "q": "Q1",
+   "src": "csr_restore_mret_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_restore_mret_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00026",
+   "q": "Q1",
+   "src": "csr_restore_dret_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_restore_dret_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00027",
+   "q": "Q1",
+   "src": "csr_save_cause_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_save_cause_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00028",
+   "q": "Q1",
+   "src": "csr_mcause_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_mcause_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00029",
+   "q": "Q1",
+   "src": "csr_mtval_i",
+   "dst": "csr_rdata_o",
+   "i": "csr_mtval_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00030",
+   "q": "Q1",
+   "src": "instr_ret_i",
+   "dst": "csr_rdata_o",
+   "i": "instr_ret_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00031",
+   "q": "Q1",
+   "src": "instr_ret_compressed_i",
+   "dst": "csr_rdata_o",
+   "i": "instr_ret_compressed_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00032",
+   "q": "Q1",
+   "src": "instr_ret_spec_i",
+   "dst": "csr_rdata_o",
+   "i": "instr_ret_spec_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00033",
+   "q": "Q1",
+   "src": "instr_ret_compressed_spec_i",
+   "dst": "csr_rdata_o",
+   "i": "instr_ret_compressed_spec_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00034",
+   "q": "Q1",
+   "src": "iside_wait_i",
+   "dst": "csr_rdata_o",
+   "i": "iside_wait_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00035",
+   "q": "Q1",
+   "src": "jump_i",
+   "dst": "csr_rdata_o",
+   "i": "jump_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00036",
+   "q": "Q1",
+   "src": "branch_i",
+   "dst": "csr_rdata_o",
+   "i": "branch_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00037",
+   "q": "Q1",
+   "src": "branch_taken_i",
+   "dst": "csr_rdata_o",
+   "i": "branch_taken_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00038",
+   "q": "Q1",
+   "src": "mem_load_i",
+   "dst": "csr_rdata_o",
+   "i": "mem_load_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00039",
+   "q": "Q1",
+   "src": "mem_store_i",
+   "dst": "csr_rdata_o",
+   "i": "mem_store_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00040",
+   "q": "Q1",
+   "src": "dside_wait_i",
+   "dst": "csr_rdata_o",
+   "i": "dside_wait_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00041",
+   "q": "Q1",
+   "src": "mul_wait_i",
+   "dst": "csr_rdata_o",
+   "i": "mul_wait_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00042",
+   "q": "Q1",
+   "src": "div_wait_i",
+   "dst": "csr_rdata_o",
+   "i": "div_wait_i",
+   "s": "csr_rdata_o"
+  },
+  {
+   "name": "sapc_q1_00043",
+   "q": "Q1",
+   "src": "hart_id_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "hart_id_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00044",
+   "q": "Q1",
+   "src": "csr_mtvec_init_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_mtvec_init_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00045",
+   "q": "Q1",
+   "src": "boot_addr_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "boot_addr_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00046",
+   "q": "Q1",
+   "src": "csr_access_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_access_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00047",
+   "q": "Q1",
+   "src": "csr_addr_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_addr_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00048",
+   "q": "Q1",
+   "src": "csr_wdata_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_wdata_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00049",
+   "q": "Q1",
+   "src": "csr_op_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_op_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00050",
+   "q": "Q1",
+   "src": "csr_op_en_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_op_en_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00051",
+   "q": "Q1",
+   "src": "irq_software_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "irq_software_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00052",
+   "q": "Q1",
+   "src": "irq_timer_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "irq_timer_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00053",
+   "q": "Q1",
+   "src": "irq_external_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "irq_external_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00054",
+   "q": "Q1",
+   "src": "irq_fast_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "irq_fast_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00055",
+   "q": "Q1",
+   "src": "nmi_mode_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "nmi_mode_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00056",
+   "q": "Q1",
+   "src": "debug_mode_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "debug_mode_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00057",
+   "q": "Q1",
+   "src": "debug_mode_entering_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "debug_mode_entering_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00058",
+   "q": "Q1",
+   "src": "debug_cause_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "debug_cause_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00059",
+   "q": "Q1",
+   "src": "debug_csr_save_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "debug_csr_save_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00060",
+   "q": "Q1",
+   "src": "pc_if_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "pc_if_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00061",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "pc_id_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00062",
+   "q": "Q1",
+   "src": "pc_wb_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "pc_wb_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00063",
+   "q": "Q1",
+   "src": "ic_scr_key_valid_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "ic_scr_key_valid_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00064",
+   "q": "Q1",
+   "src": "csr_save_if_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_save_if_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00065",
+   "q": "Q1",
+   "src": "csr_save_id_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_save_id_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00066",
+   "q": "Q1",
+   "src": "csr_save_wb_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_save_wb_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00067",
+   "q": "Q1",
+   "src": "csr_restore_mret_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_restore_mret_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00068",
+   "q": "Q1",
+   "src": "csr_restore_dret_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_restore_dret_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00069",
+   "q": "Q1",
+   "src": "csr_save_cause_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_save_cause_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00070",
+   "q": "Q1",
+   "src": "csr_mcause_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_mcause_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00071",
+   "q": "Q1",
+   "src": "csr_mtval_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_mtval_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00072",
+   "q": "Q1",
+   "src": "instr_ret_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "instr_ret_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00073",
+   "q": "Q1",
+   "src": "instr_ret_compressed_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "instr_ret_compressed_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00074",
+   "q": "Q1",
+   "src": "instr_ret_spec_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "instr_ret_spec_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00075",
+   "q": "Q1",
+   "src": "instr_ret_compressed_spec_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "instr_ret_compressed_spec_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00076",
+   "q": "Q1",
+   "src": "iside_wait_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "iside_wait_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00077",
+   "q": "Q1",
+   "src": "jump_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "jump_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00078",
+   "q": "Q1",
+   "src": "branch_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "branch_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00079",
+   "q": "Q1",
+   "src": "branch_taken_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "branch_taken_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00080",
+   "q": "Q1",
+   "src": "mem_load_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "mem_load_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00081",
+   "q": "Q1",
+   "src": "mem_store_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "mem_store_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00082",
+   "q": "Q1",
+   "src": "dside_wait_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "dside_wait_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00083",
+   "q": "Q1",
+   "src": "mul_wait_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "mul_wait_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00084",
+   "q": "Q1",
+   "src": "div_wait_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "div_wait_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00085",
+   "q": "Q1",
+   "src": "hart_id_i",
+   "dst": "priv_mode_id_o",
+   "i": "hart_id_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00086",
+   "q": "Q1",
+   "src": "csr_mtvec_init_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_mtvec_init_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00087",
+   "q": "Q1",
+   "src": "boot_addr_i",
+   "dst": "priv_mode_id_o",
+   "i": "boot_addr_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00088",
+   "q": "Q1",
+   "src": "csr_access_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_access_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00089",
+   "q": "Q1",
+   "src": "csr_addr_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_addr_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00090",
+   "q": "Q1",
+   "src": "csr_wdata_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_wdata_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00091",
+   "q": "Q1",
+   "src": "csr_op_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_op_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00092",
+   "q": "Q1",
+   "src": "csr_op_en_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_op_en_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00093",
+   "q": "Q1",
+   "src": "irq_software_i",
+   "dst": "priv_mode_id_o",
+   "i": "irq_software_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00094",
+   "q": "Q1",
+   "src": "irq_timer_i",
+   "dst": "priv_mode_id_o",
+   "i": "irq_timer_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00095",
+   "q": "Q1",
+   "src": "irq_external_i",
+   "dst": "priv_mode_id_o",
+   "i": "irq_external_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00096",
+   "q": "Q1",
+   "src": "irq_fast_i",
+   "dst": "priv_mode_id_o",
+   "i": "irq_fast_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00097",
+   "q": "Q1",
+   "src": "nmi_mode_i",
+   "dst": "priv_mode_id_o",
+   "i": "nmi_mode_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00098",
+   "q": "Q1",
+   "src": "debug_mode_i",
+   "dst": "priv_mode_id_o",
+   "i": "debug_mode_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00099",
+   "q": "Q1",
+   "src": "debug_mode_entering_i",
+   "dst": "priv_mode_id_o",
+   "i": "debug_mode_entering_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00100",
+   "q": "Q1",
+   "src": "debug_cause_i",
+   "dst": "priv_mode_id_o",
+   "i": "debug_cause_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00101",
+   "q": "Q1",
+   "src": "debug_csr_save_i",
+   "dst": "priv_mode_id_o",
+   "i": "debug_csr_save_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00102",
+   "q": "Q1",
+   "src": "pc_if_i",
+   "dst": "priv_mode_id_o",
+   "i": "pc_if_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00103",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "priv_mode_id_o",
+   "i": "pc_id_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00104",
+   "q": "Q1",
+   "src": "pc_wb_i",
+   "dst": "priv_mode_id_o",
+   "i": "pc_wb_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00105",
+   "q": "Q1",
+   "src": "ic_scr_key_valid_i",
+   "dst": "priv_mode_id_o",
+   "i": "ic_scr_key_valid_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00106",
+   "q": "Q1",
+   "src": "csr_save_if_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_save_if_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00107",
+   "q": "Q1",
+   "src": "csr_save_id_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_save_id_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00108",
+   "q": "Q1",
+   "src": "csr_save_wb_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_save_wb_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00109",
+   "q": "Q1",
+   "src": "csr_restore_mret_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_restore_mret_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00110",
+   "q": "Q1",
+   "src": "csr_restore_dret_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_restore_dret_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00111",
+   "q": "Q1",
+   "src": "csr_save_cause_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_save_cause_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00112",
+   "q": "Q1",
+   "src": "csr_mcause_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_mcause_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00113",
+   "q": "Q1",
+   "src": "csr_mtval_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_mtval_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00114",
+   "q": "Q1",
+   "src": "instr_ret_i",
+   "dst": "priv_mode_id_o",
+   "i": "instr_ret_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00115",
+   "q": "Q1",
+   "src": "instr_ret_compressed_i",
+   "dst": "priv_mode_id_o",
+   "i": "instr_ret_compressed_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00116",
+   "q": "Q1",
+   "src": "instr_ret_spec_i",
+   "dst": "priv_mode_id_o",
+   "i": "instr_ret_spec_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00117",
+   "q": "Q1",
+   "src": "instr_ret_compressed_spec_i",
+   "dst": "priv_mode_id_o",
+   "i": "instr_ret_compressed_spec_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00118",
+   "q": "Q1",
+   "src": "iside_wait_i",
+   "dst": "priv_mode_id_o",
+   "i": "iside_wait_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00119",
+   "q": "Q1",
+   "src": "jump_i",
+   "dst": "priv_mode_id_o",
+   "i": "jump_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00120",
+   "q": "Q1",
+   "src": "branch_i",
+   "dst": "priv_mode_id_o",
+   "i": "branch_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00121",
+   "q": "Q1",
+   "src": "branch_taken_i",
+   "dst": "priv_mode_id_o",
+   "i": "branch_taken_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00122",
+   "q": "Q1",
+   "src": "mem_load_i",
+   "dst": "priv_mode_id_o",
+   "i": "mem_load_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00123",
+   "q": "Q1",
+   "src": "mem_store_i",
+   "dst": "priv_mode_id_o",
+   "i": "mem_store_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00124",
+   "q": "Q1",
+   "src": "dside_wait_i",
+   "dst": "priv_mode_id_o",
+   "i": "dside_wait_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00125",
+   "q": "Q1",
+   "src": "mul_wait_i",
+   "dst": "priv_mode_id_o",
+   "i": "mul_wait_i",
+   "s": "priv_mode_id_o"
+  },
+  {
+   "name": "sapc_q1_00126",
+   "q": "Q1",
+   "src": "div_wait_i",
+   "dst": "priv_mode_id_o",
+   "i": "div_wait_i",
+   "s": "priv_mode_id_o"
+  }
+ ],
+ "report": "results/raw/aqrs_gapclose_sapc/csr/csr_base_results.txt",
+ "fpv_assertions": [
+  "csr_SEC_1",
+  "csr_SEC_2",
+  "csr_SEC_3",
+  "csr_SEC_4",
+  "csr_SEC_5",
+  "csr_SEC_6",
+  "csr_SEC_7",
+  "csr_SEC_8",
+  "csr_SEC_9",
+  "csr_SEC_10"
+ ],
+ "tcl": "jasper/aqrs_gapclose/sapc/csr_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

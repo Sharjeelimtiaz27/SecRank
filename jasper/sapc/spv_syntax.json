@@ -1,0 +1,15 @@
+{
+  "note": "SPV command syntax checked against 'help check_spv' of JasperGold 2024.06.002. check_spv -init must precede analyze/elaborate, which metrics/sapc/gen_sapc.py:insert_init() guarantees. Placeholders: <SRC> <DST> <NAME> <SIG>.",
+  "verified_syntax": {
+    "init": "check_spv -init    (no options; must precede analyze and elaborate; all other SPV commands must follow it)",
+    "create": "check_spv -create -from <signal_tcl_list> (-to) <signal_tcl_list> [-cover] [-from_precond <expr>] [-to_precond <expr>] [-not_through <signal_or_instance_tcl_list>] [-include_control_logic|-exclude_control_logic] [-task <t>|-name <name>]",
+    "prove": "check_spv -prove [-task <t>|-property <list>] [-strategy (basic|proof)] [-time_limit] [-engine_mode <list>]",
+    "list": "check_spv -list (connection_specs | properties) [-silent]",
+    "unused_but_available": "-abstract, -consistency, -load <csv>, -not_through (candidate for refining SAPC path queries)"
+  },
+  "init": ["check_spv -init"],
+  "create": "check_spv -create -from {<SRC>} -to {<DST>} -name {<NAME>}",
+  "prove": "check_spv -prove",
+  "stopat": "stopat {<SIG>}",
+  "time_limit": ""
+}

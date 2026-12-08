@@ -1,0 +1,128 @@
+{
+ "mode": "trigger_free",
+ "mode_label": "trigger_free (MAIN result, decision 3 of 21 Oct 2026: trigger abstracted by stopat, payload may act in any cycle)",
+ "main_mode": "trigger_free",
+ "is_main_result": true,
+ "trojan_root": "rtl/ibex/trojaned_security_modules",
+ "trigger_cut": "trojan_active",
+ "complete": true,
+ "property_status_counts": {
+  "proven": 334,
+  "cex": 59
+ },
+ "tder_all": {
+  "n": 39,
+  "detected": 12,
+  "tder_pct": 30.7692
+ },
+ "tder_observable": {
+  "n": 39,
+  "detected": 12,
+  "tder_pct": 30.7692
+ },
+ "tder_by_split": {
+  "held_out": {
+   "n": 20,
+   "detected": 7,
+   "tder_pct": 35.0
+  },
+  "refinement": {
+   "n": 19,
+   "detected": 5,
+   "tder_pct": 26.3158
+  }
+ },
+ "tder_by_split_observable": {
+  "held_out": {
+   "n": 20,
+   "detected": 7,
+   "tder_pct": 35.0
+  },
+  "refinement": {
+   "n": 19,
+   "detected": 5,
+   "tder_pct": 26.3158
+  }
+ },
+ "tder_by_category": {
+  "Availability": {
+   "n": 6,
+   "detected": 0,
+   "tder_pct": 0.0
+  },
+  "Covert": {
+   "n": 7,
+   "detected": 3,
+   "tder_pct": 42.8571
+  },
+  "DoS": {
+   "n": 7,
+   "detected": 1,
+   "tder_pct": 14.2857
+  },
+  "Integrity": {
+   "n": 7,
+   "detected": 4,
+   "tder_pct": 57.1429
+  },
+  "Leak": {
+   "n": 7,
+   "detected": 1,
+   "tder_pct": 14.2857
+  },
+  "Privilege": {
+   "n": 5,
+   "detected": 3,
+   "tder_pct": 60.0
+  }
+ },
+ "tder_by_rtl_module": {
+  "ibex_controller": {
+   "n": 6,
+   "detected": 2,
+   "tder_pct": 33.3333
+  },
+  "ibex_cs_registers": {
+   "n": 6,
+   "detected": 3,
+   "tder_pct": 50.0
+  },
+  "ibex_ex_block": {
+   "n": 6,
+   "detected": 2,
+   "tder_pct": 33.3333
+  },
+  "ibex_id_stage": {
+   "n": 6,
+   "detected": 0,
+   "tder_pct": 0.0
+  },
+  "ibex_load_store_unit": {
+   "n": 5,
+   "detected": 0,
+   "tder_pct": 0.0
+  },
+  "ibex_pmp": {
+   "n": 5,
+   "detected": 4,
+   "tder_pct": 80.0
+  },
+  "ibex_wb_stage": {
+   "n": 5,
+   "detected": 1,
+   "tder_pct": 20.0
+  }
+ },
+ "trojans_with_undetermined_and_no_detection": [],
+ "trojans_with_error": [],
+ "trojans_not_run": [],
+ "wtdr": {
+  "computed": false,
+  "reason": "TPI weights not available (no config/tpi_weights.json). The Trojan summaries in rtl/ibex/generated_trojans give only a severity label (Critical/High/Medium), which is not a TPI value. WTDR left uncomputed."
+ },
+ "notes": [
+  "TDER counts a Trojan as detected if at least one assertion of any logical module it ran in has status cex while being proven on clean RTL.",
+  "undetermined is never counted as detected or as proven.",
+  "tder_all uses all Trojans of the plan (39); not_observable Trojans count as undetected. tder_observable excludes them."
+ ]
+}

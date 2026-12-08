@@ -1,0 +1,607 @@
+{
+ "calibration_report": "results/raw/aqrs_sapc/smoke/smoke_calib_results.txt",
+ "report_found": true,
+ "checks": [
+  {
+   "id": "polarity",
+   "description": "SPV 'cex' means path, 'proven' means no path",
+   "passed": true,
+   "observed": "pos=cex, none=proven",
+   "required": true
+  },
+  {
+   "id": "functional",
+   "description": "SPV is functional: structural-only path a_i -> y_mask_o is NOT reported",
+   "passed": true,
+   "observed": "mask=proven",
+   "required": true
+  },
+  {
+   "id": "sequential",
+   "description": "SPV finds a path through a flop",
+   "passed": true,
+   "observed": "seq=cex",
+   "required": true
+  },
+  {
+   "id": "stopat_cuts",
+   "description": "a stopat net blocks SPV paths through it",
+   "passed": true,
+   "observed": "cut_a=proven",
+   "required": true
+  },
+  {
+   "id": "stopat_source",
+   "description": "a stopat net can be an SPV source",
+   "passed": true,
+   "observed": "cut_m=cex",
+   "required": false
+  },
+  {
+   "id": "bypass",
+   "description": "a path around a stopat net is still found",
+   "passed": true,
+   "observed": "byp=cex",
+   "required": false
+  },
+  {
+   "id": "internal_source",
+   "description": "an internal flop can be an SPV source",
+   "passed": true,
+   "observed": "int_src=cex",
+   "required": false
+  },
+  {
+   "id": "bind_destination",
+   "description": "a net inside a bound instance (u_chk.f) can be an SPV destination",
+   "passed": true,
+   "observed": "bind_pos=cex, bind_neg=proven",
+   "required": true
+  },
+  {
+   "id": "fpv_cut",
+   "description": "a proven assertion fails once a net it watches is cut",
+   "passed": true,
+   "observed": "cal_fpv_cut=cex",
+   "required": true
+  },
+  {
+   "id": "fpv_keep",
+   "description": "an assertion that does not watch the cut net stays proven",
+   "passed": true,
+   "observed": "cal_fpv_keep=proven",
+   "required": true
+  },
+  {
+   "id": "fpv_out_port",
+   "description": "cutting a top-level output port (stopat y_out_o) reaches the bound checker",
+   "passed": true,
+   "observed": "cal_fpv_out=cex",
+   "required": true
+  },
+  {
+   "id": "fpv_port",
+   "description": "cutting the checker's copy of an input (stopat u_chk.c_i) works",
+   "passed": true,
+   "observed": "cal_fpv_port=cex",
+   "required": false
+  },
+  {
+   "id": "fpv_subport_in",
+   "description": "cutting an INPUT port of an ordinary sub-instance (stopat u_sub.p_i) changes what the sub-instance sees but not the parent's variable",
+   "passed": true,
+   "observed": "cal_fpv_sub_in=cex",
+   "required": false
+  },
+  {
+   "id": "fpv_subport_out",
+   "description": "cutting an OUTPUT port of an ordinary sub-instance (stopat u_sub.t_o) reaches the parent's net",
+   "passed": true,
+   "observed": "cal_fpv_sub_out=cex",
+   "required": false
+  }
+ ],
+ "spv": {
+  "pos": {
+   "name": "sapc_cal_00001",
+   "src": "a_i",
+   "dst": "y_pos_o",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "none": {
+   "name": "sapc_cal_00002",
+   "src": "a_i",
+   "dst": "y_none_o",
+   "raw": "proven",
+   "answer": "no_path",
+   "expected": "no_path"
+  },
+  "mask": {
+   "name": "sapc_cal_00003",
+   "src": "a_i",
+   "dst": "y_mask_o",
+   "raw": "proven",
+   "answer": "no_path",
+   "expected": "no_path"
+  },
+  "seq": {
+   "name": "sapc_cal_00004",
+   "src": "a_i",
+   "dst": "y_seq_o",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "cut_a": {
+   "name": "sapc_cal_00005",
+   "src": "a_i",
+   "dst": "y_cut_o",
+   "raw": "proven",
+   "answer": "no_path",
+   "expected": "no_path"
+  },
+  "cut_m": {
+   "name": "sapc_cal_00006",
+   "src": "m",
+   "dst": "y_cut_o",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "byp": {
+   "name": "sapc_cal_00007",
+   "src": "a_i",
+   "dst": "y_byp_o",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "int_src": {
+   "name": "sapc_cal_00008",
+   "src": "s_q",
+   "dst": "y_seq_o",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "bind_pos": {
+   "name": "sapc_cal_00009",
+   "src": "a_i",
+   "dst": "u_chk.f",
+   "raw": "cex",
+   "answer": "path",
+   "expected": "path"
+  },
+  "bind_neg": {
+   "name": "sapc_cal_00010",
+   "src": "a_i",
+   "dst": "u_chk.g",
+   "raw": "proven",
+   "answer": "no_path",
+   "expected": "no_path"
+  },
+  "self": {
+   "name": "sapc_cal_00011",
+   "src": "a_i",
+   "dst": "a_i",
+   "raw": "cex",
+   "answer": "path",
+   "expected": null
+  }
+ },
+ "fpv": {
+  "cal_fpv_cut": {
+   "status": "cex",
+   "expected": "cex"
+  },
+  "cal_fpv_keep": {
+   "status": "proven",
+   "expected": "proven"
+  },
+  "cal_fpv_out": {
+   "status": "cex",
+   "expected": "cex"
+  },
+  "cal_fpv_port": {
+   "status": "cex",
+   "expected": "cex"
+  },
+  "cal_fpv_sub_in": {
+   "status": "cex",
+   "expected": "cex"
+  },
+  "cal_fpv_sub_out": {
+   "status": "cex",
+   "expected": "cex"
+  }
+ },
+ "passed": true,
+ "w_spv_usable": true,
+ "input_cut_usable": true,
+ "subport_input_cut_usable": true,
+ "subport_output_cut_usable": true,
+ "csr_sections": [
+  {
+   "session": "smoke_csr_base",
+   "report_found": true,
+   "spv": {
+    "sapc_q1_00001": {
+     "src": "hart_id_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_q1_00002": {
+     "src": "csr_addr_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "cex",
+     "answer": "path"
+    },
+    "sapc_q1_00003": {
+     "src": "csr_op_i",
+     "dst": "priv_mode_id_o",
+     "raw": "cex",
+     "answer": "path"
+    }
+   },
+   "fpv": {
+    "csr_SEC_1": "proven",
+    "csr_SEC_2": "proven",
+    "csr_SEC_3": "proven",
+    "csr_SEC_4": "proven",
+    "csr_SEC_5": "proven",
+    "csr_SEC_6": "proven",
+    "csr_SEC_7": "proven",
+    "csr_SEC_8": "proven",
+    "csr_SEC_9": "proven",
+    "csr_SEC_10": "proven"
+   },
+   "clean_all_proven": true
+  },
+  {
+   "session": "smoke_csr_cut_driven",
+   "report_found": true,
+   "spv": {
+    "sapc_q2_00001": {
+     "src": "illegal_csr_insn_o",
+     "dst": "u_csr_fail.fail_csr_SEC_1",
+     "raw": "cex",
+     "answer": "path"
+    },
+    "sapc_q2_00002": {
+     "src": "illegal_csr_insn_o",
+     "dst": "u_csr_fail.fail_csr_SEC_2",
+     "raw": "cex",
+     "answer": "path"
+    },
+    "sapc_wit_00001": {
+     "src": "hart_id_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00002": {
+     "src": "csr_mtvec_init_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00003": {
+     "src": "boot_addr_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00004": {
+     "src": "csr_access_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00005": {
+     "src": "csr_addr_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00006": {
+     "src": "csr_wdata_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00007": {
+     "src": "csr_op_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00008": {
+     "src": "csr_op_en_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00009": {
+     "src": "irq_software_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00010": {
+     "src": "irq_timer_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00011": {
+     "src": "irq_external_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00012": {
+     "src": "irq_fast_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00013": {
+     "src": "nmi_mode_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00014": {
+     "src": "debug_mode_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00015": {
+     "src": "debug_mode_entering_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00016": {
+     "src": "debug_cause_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00017": {
+     "src": "debug_csr_save_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00018": {
+     "src": "pc_if_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00019": {
+     "src": "pc_id_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00020": {
+     "src": "pc_wb_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00021": {
+     "src": "ic_scr_key_valid_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00022": {
+     "src": "csr_save_if_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00023": {
+     "src": "csr_save_id_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00024": {
+     "src": "csr_save_wb_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00025": {
+     "src": "csr_restore_mret_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00026": {
+     "src": "csr_restore_dret_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00027": {
+     "src": "csr_save_cause_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00028": {
+     "src": "csr_mcause_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00029": {
+     "src": "csr_mtval_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00030": {
+     "src": "instr_ret_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00031": {
+     "src": "instr_ret_compressed_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00032": {
+     "src": "instr_ret_spec_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00033": {
+     "src": "instr_ret_compressed_spec_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00034": {
+     "src": "iside_wait_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00035": {
+     "src": "jump_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00036": {
+     "src": "branch_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00037": {
+     "src": "branch_taken_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00038": {
+     "src": "mem_load_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00039": {
+     "src": "mem_store_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00040": {
+     "src": "dside_wait_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00041": {
+     "src": "mul_wait_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00042": {
+     "src": "div_wait_i",
+     "dst": "illegal_csr_insn_o",
+     "raw": "proven",
+     "answer": "no_path"
+    }
+   },
+   "fpv": {
+    "csr_SEC_1": "cex",
+    "csr_SEC_2": "cex"
+   },
+   "lemma1_agreement": [
+    {
+     "A": "csr_SEC_1",
+     "w_fpv": "path",
+     "w_spv": "path",
+     "agree": true
+    },
+    {
+     "A": "csr_SEC_2",
+     "w_fpv": "path",
+     "w_spv": "path",
+     "agree": true
+    }
+   ],
+   "cut_witnesses": [
+    "proven"
+   ]
+  },
+  {
+   "session": "smoke_csr_cut_input",
+   "report_found": true,
+   "spv": {
+    "sapc_q2_00001": {
+     "src": "u_csr_fail.csr_access_i",
+     "dst": "u_csr_fail.fail_csr_SEC_1",
+     "raw": "cex",
+     "answer": "path"
+    },
+    "sapc_q2_00002": {
+     "src": "u_csr_fail.csr_access_i",
+     "dst": "u_csr_fail.fail_csr_SEC_2",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00001": {
+     "src": "csr_access_i",
+     "dst": "u_csr_assert.csr_access_i",
+     "raw": "proven",
+     "answer": "no_path"
+    },
+    "sapc_wit_00002": {
+     "src": "csr_access_i",
+     "dst": "u_csr_fail.csr_access_i",
+     "raw": "proven",
+     "answer": "no_path"
+    }
+   },
+   "fpv": {
+    "csr_SEC_1": "cex",
+    "csr_SEC_2": "proven"
+   },
+   "lemma1_agreement": [
+    {
+     "A": "csr_SEC_1",
+     "w_fpv": "path",
+     "w_spv": "path",
+     "agree": true
+    },
+    {
+     "A": "csr_SEC_2",
+     "w_fpv": "no_path",
+     "w_spv": "no_path",
+     "agree": true
+    }
+   ],
+   "cut_witnesses": [
+    "proven"
+   ]
+  }
+ ],
+ "multi_session_ok": true
+}

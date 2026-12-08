@@ -1,0 +1,459 @@
+{
+ "session": "eti_cut_04",
+ "module": "eti",
+ "kind": "cut",
+ "cut_signal": "csr_restore_mret_id_o",
+ "cut_kind": "driven",
+ "stopat": [
+  "csr_restore_mret_id_o"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_1",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_2",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_3",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_4",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_5",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_6",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_7",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_8",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_9",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_9"
+  },
+  {
+   "name": "sapc_q2_00010",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_10",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_10"
+  },
+  {
+   "name": "sapc_q2_00011",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_11",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_11"
+  },
+  {
+   "name": "sapc_q2_00012",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_12",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_12"
+  },
+  {
+   "name": "sapc_q2_00013",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_13",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_13"
+  },
+  {
+   "name": "sapc_q2_00014",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_14",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_14"
+  },
+  {
+   "name": "sapc_q2_00015",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_15",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_15"
+  },
+  {
+   "name": "sapc_q2_00016",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_16",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_16"
+  },
+  {
+   "name": "sapc_q2_00017",
+   "q": "Q2",
+   "src": "csr_restore_mret_id_o",
+   "dst": "u_eti_fail.fail_eti_SEC_17",
+   "s": "csr_restore_mret_id_o",
+   "A": "eti_SEC_17"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "illegal_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "illegal_insn_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "ecall_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "ecall_insn_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "mret_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "mret_insn_i"
+  },
+  {
+   "name": "sapc_wit_00004",
+   "q": "WIT",
+   "src": "dret_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "dret_insn_i"
+  },
+  {
+   "name": "sapc_wit_00005",
+   "q": "WIT",
+   "src": "wfi_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "wfi_insn_i"
+  },
+  {
+   "name": "sapc_wit_00006",
+   "q": "WIT",
+   "src": "ebrk_insn_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "ebrk_insn_i"
+  },
+  {
+   "name": "sapc_wit_00007",
+   "q": "WIT",
+   "src": "csr_pipe_flush_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "csr_pipe_flush_i"
+  },
+  {
+   "name": "sapc_wit_00008",
+   "q": "WIT",
+   "src": "instr_valid_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_valid_i"
+  },
+  {
+   "name": "sapc_wit_00009",
+   "q": "WIT",
+   "src": "instr_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_i"
+  },
+  {
+   "name": "sapc_wit_00010",
+   "q": "WIT",
+   "src": "instr_compressed_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_compressed_i"
+  },
+  {
+   "name": "sapc_wit_00011",
+   "q": "WIT",
+   "src": "instr_is_compressed_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_is_compressed_i"
+  },
+  {
+   "name": "sapc_wit_00012",
+   "q": "WIT",
+   "src": "instr_bp_taken_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_bp_taken_i"
+  },
+  {
+   "name": "sapc_wit_00013",
+   "q": "WIT",
+   "src": "instr_fetch_err_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_fetch_err_i"
+  },
+  {
+   "name": "sapc_wit_00014",
+   "q": "WIT",
+   "src": "instr_fetch_err_plus2_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_fetch_err_plus2_i"
+  },
+  {
+   "name": "sapc_wit_00015",
+   "q": "WIT",
+   "src": "pc_id_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "pc_id_i"
+  },
+  {
+   "name": "sapc_wit_00016",
+   "q": "WIT",
+   "src": "instr_exec_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "instr_exec_i"
+  },
+  {
+   "name": "sapc_wit_00017",
+   "q": "WIT",
+   "src": "lsu_addr_last_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "lsu_addr_last_i"
+  },
+  {
+   "name": "sapc_wit_00018",
+   "q": "WIT",
+   "src": "load_err_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "load_err_i"
+  },
+  {
+   "name": "sapc_wit_00019",
+   "q": "WIT",
+   "src": "store_err_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "store_err_i"
+  },
+  {
+   "name": "sapc_wit_00020",
+   "q": "WIT",
+   "src": "mem_resp_intg_err_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "mem_resp_intg_err_i"
+  },
+  {
+   "name": "sapc_wit_00021",
+   "q": "WIT",
+   "src": "branch_set_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "branch_set_i"
+  },
+  {
+   "name": "sapc_wit_00022",
+   "q": "WIT",
+   "src": "branch_not_set_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "branch_not_set_i"
+  },
+  {
+   "name": "sapc_wit_00023",
+   "q": "WIT",
+   "src": "jump_set_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "jump_set_i"
+  },
+  {
+   "name": "sapc_wit_00024",
+   "q": "WIT",
+   "src": "csr_mstatus_mie_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "csr_mstatus_mie_i"
+  },
+  {
+   "name": "sapc_wit_00025",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "irq_pending_i"
+  },
+  {
+   "name": "sapc_wit_00026",
+   "q": "WIT",
+   "src": "irqs_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "irqs_i"
+  },
+  {
+   "name": "sapc_wit_00027",
+   "q": "WIT",
+   "src": "irq_nm_ext_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "irq_nm_ext_i"
+  },
+  {
+   "name": "sapc_wit_00028",
+   "q": "WIT",
+   "src": "debug_req_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "debug_req_i"
+  },
+  {
+   "name": "sapc_wit_00029",
+   "q": "WIT",
+   "src": "debug_single_step_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "debug_single_step_i"
+  },
+  {
+   "name": "sapc_wit_00030",
+   "q": "WIT",
+   "src": "debug_ebreakm_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "debug_ebreakm_i"
+  },
+  {
+   "name": "sapc_wit_00031",
+   "q": "WIT",
+   "src": "debug_ebreaku_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "debug_ebreaku_i"
+  },
+  {
+   "name": "sapc_wit_00032",
+   "q": "WIT",
+   "src": "trigger_match_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "trigger_match_i"
+  },
+  {
+   "name": "sapc_wit_00033",
+   "q": "WIT",
+   "src": "priv_mode_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "priv_mode_i"
+  },
+  {
+   "name": "sapc_wit_00034",
+   "q": "WIT",
+   "src": "stall_id_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "stall_id_i"
+  },
+  {
+   "name": "sapc_wit_00035",
+   "q": "WIT",
+   "src": "stall_wb_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "stall_wb_i"
+  },
+  {
+   "name": "sapc_wit_00036",
+   "q": "WIT",
+   "src": "ready_wb_i",
+   "dst": "csr_restore_mret_id_o",
+   "s": "csr_restore_mret_id_o",
+   "i": "ready_wb_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/eti/eti_cut_04_results.txt",
+ "fpv_assertions": [
+  "eti_SEC_1",
+  "eti_SEC_2",
+  "eti_SEC_3",
+  "eti_SEC_4",
+  "eti_SEC_5",
+  "eti_SEC_6",
+  "eti_SEC_7",
+  "eti_SEC_8",
+  "eti_SEC_9",
+  "eti_SEC_10",
+  "eti_SEC_11",
+  "eti_SEC_12",
+  "eti_SEC_13",
+  "eti_SEC_14",
+  "eti_SEC_15",
+  "eti_SEC_16",
+  "eti_SEC_17"
+ ],
+ "note": "",
+ "tcl": "build/sapc/eti_cut_04.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

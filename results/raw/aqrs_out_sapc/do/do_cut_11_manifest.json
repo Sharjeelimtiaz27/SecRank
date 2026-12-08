@@ -1,0 +1,80 @@
+{
+ "session": "do_cut_11",
+ "module": "do",
+ "kind": "cut",
+ "cut_signal": "pc_id_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_gc.pc_id_i",
+  "u_do_assert.pc_id_i",
+  "u_do_fail.pc_id_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_do_fail.pc_id_i",
+   "dst": "u_do_fail.fail_do_SEC_1",
+   "s": "pc_id_i",
+   "A": "do_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_do_fail.pc_id_i",
+   "dst": "u_do_fail.fail_do_SEC_2",
+   "s": "pc_id_i",
+   "A": "do_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_do_fail.pc_id_i",
+   "dst": "u_do_fail.fail_do_SEC_3",
+   "s": "pc_id_i",
+   "A": "do_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_do_fail.pc_id_i",
+   "dst": "u_do_fail.fail_do_SEC_4",
+   "s": "pc_id_i",
+   "A": "do_SEC_4"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "pc_id_i",
+   "dst": "u_gc.pc_id_i",
+   "s": "pc_id_i",
+   "i": "pc_id_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "pc_id_i",
+   "dst": "u_do_assert.pc_id_i",
+   "s": "pc_id_i",
+   "i": "pc_id_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "pc_id_i",
+   "dst": "u_do_fail.pc_id_i",
+   "s": "pc_id_i",
+   "i": "pc_id_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/do/do_cut_11_results.txt",
+ "fpv_assertions": [
+  "do_SEC_1",
+  "do_SEC_2",
+  "do_SEC_3",
+  "do_SEC_4"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/do_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

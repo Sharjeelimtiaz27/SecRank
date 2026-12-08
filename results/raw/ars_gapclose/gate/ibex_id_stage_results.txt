@@ -1,0 +1,40 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+-----------------------------------------------------------------------------------------------------------
+       Name                                               |    Result    |  Engine  |  Bound  |  Time    
+-----------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]------------------------------------------------------------------------------------------
+[1]   ibex_id_stage.u_gc.gc_D_add                              proven          Hp     Infinite    0.005 s      
+[2]   ibex_id_stage.u_gc.gc_D_add:precondition1                covered         Hp            1    0.012 s      
+[3]   ibex_id_stage.u_gc.gc_D_xor                              proven          Hp     Infinite    0.008 s      
+[4]   ibex_id_stage.u_gc.gc_D_xor:precondition1                covered         Hp            1    0.026 s      
+[5]   ibex_id_stage.u_gc.gc_D_or                               proven          Hp     Infinite    0.008 s      
+[6]   ibex_id_stage.u_gc.gc_D_or:precondition1                 covered         Hp            1    0.037 s      
+[7]   ibex_id_stage.u_gc.gc_D_and                              proven          Hp     Infinite    0.008 s      
+[8]   ibex_id_stage.u_gc.gc_D_and:precondition1                covered         Hp            1    0.047 s      
+[9]   ibex_id_stage.u_gc.gc_D_sub                              proven          Hp     Infinite    0.009 s      
+[10]  ibex_id_stage.u_gc.gc_D_sub:precondition1                covered         Hp            1    0.058 s      
+[11]  ibex_id_stage.u_gc.gc_D_addi                             proven          Hp     Infinite    0.009 s      
+[12]  ibex_id_stage.u_gc.gc_D_addi:precondition1               covered         Hp            1    0.069 s      
+[13]  ibex_id_stage.u_gc.gc_P_lsu_hold                         proven          Hp     Infinite    0.009 s      
+[14]  ibex_id_stage.u_gc.gc_P_lsu_hold:precondition1           covered         Hp            4    0.112 s      
+[15]  ibex_id_stage.u_gc.gc_P_ill_nowb                         cex             Hp            4    0.124 s      
+[16]  ibex_id_stage.u_gc.gc_P_ill_nowb:precondition1           covered         PRE           1    0.000 s      
+[17]  ibex_id_stage.u_gc.gc_P_jal_2cyc                         cex             Hp            1    0.080 s      
+[18]  ibex_id_stage.u_gc.gc_P_jal_2cyc:precondition1           covered         Hp            1    0.080 s      
+[19]  ibex_id_stage.u_gc.gc_P_br_2cyc                          cex             Hp            1    0.091 s      
+[20]  ibex_id_stage.u_gc.gc_P_br_2cyc:precondition1            covered         Hp            1    0.091 s      
+[21]  ibex_id_stage.u_gc.gc_F_id_resp:precondition1            covered         Hp            4    0.112 s      
+[22]  ibex_id_stage.u_gc.gc_F_id_hold:precondition1            covered         Hp            1    0.101 s      
+[23]  ibex_id_stage.u_gc.gc_L_id_lsu                           cex             Hp        4 + 2    0.001 s      
+[24]  ibex_id_stage.u_gc.gc_L_id_lsu:precondition1             covered         Hp            4    0.112 s      

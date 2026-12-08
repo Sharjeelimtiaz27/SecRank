@@ -1,0 +1,13 @@
+REFS ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 3 rf_waddr_id_i rf_waddr_wb_o rf_we_wb_o
+FSEED ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 4 rf_waddr_id_i rf_waddr_wb_o rf_wdata_wb_mux_we rf_we_wb_o
+ALIASFIX ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 1 rf_we_wb_o~>rf_wdata_wb_mux_we
+BWD ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 6 rf_waddr_id_i rf_waddr_wb_o rf_wdata_wb_mux_we rf_we_id_i rf_we_lsu_i rf_we_wb_o
+FWD ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 5 rf_waddr_id_i rf_waddr_wb_o rf_wdata_wb_mux_we rf_wdata_wb_o rf_we_wb_o
+CONE ru <embedded>::ibex_wb_stage.u_ru_assert._assert_1 4 rf_waddr_id_i rf_waddr_wb_o rf_wdata_wb_mux_we rf_we_wb_o
+REFS ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 6 rf_wdata_id_i rf_wdata_lsu_i rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o
+FSEED ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 7 rf_wdata_id_i rf_wdata_lsu_i rf_wdata_wb_mux_we rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o
+ALIASFIX ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 1 rf_we_wb_o~>rf_wdata_wb_mux_we
+BWD ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 9 rf_wdata_id_i rf_wdata_lsu_i {rf_wdata_wb_mux[0]} {rf_wdata_wb_mux[1]} rf_wdata_wb_mux_we rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o
+FWD ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 11 rf_wdata_id_i rf_wdata_lsu_i {rf_wdata_wb_mux[0]} {rf_wdata_wb_mux[1]} rf_wdata_wb_mux_we {rf_wdata_wb_mux_we[0]} {rf_wdata_wb_mux_we[1]} rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o
+CONE ru <embedded>::ibex_wb_stage.u_ru_assert._assert_2 9 rf_wdata_id_i rf_wdata_lsu_i {rf_wdata_wb_mux[0]} {rf_wdata_wb_mux[1]} rf_wdata_wb_mux_we rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o
+UNION ru 11 rf_waddr_id_i rf_waddr_wb_o rf_wdata_id_i rf_wdata_lsu_i {rf_wdata_wb_mux[0]} {rf_wdata_wb_mux[1]} rf_wdata_wb_mux_we rf_wdata_wb_o rf_we_id_i rf_we_lsu_i rf_we_wb_o

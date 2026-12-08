@@ -1,0 +1,538 @@
+{
+  "note": "per-assertion AER denominator; see aer_coi.json",
+  "modules": {
+    "cf": {
+      "<embedded>::ibex_controller.u_cf_assert._assert_1": [
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_2": [
+        "csr_restore_dret_id_o",
+        "csr_restore_mret_id_o",
+        "csr_save_cause_o",
+        "ctrl_fsm_cs",
+        "debug_csr_save_o",
+        "debug_mode_entering_o",
+        "debug_mode_q",
+        "exc_req_q",
+        "illegal_insn_q",
+        "nmi_mode_q",
+        "nt_branch_mispredict_o",
+        "pc_mux_o",
+        "pc_set_o",
+        "perf_jump_o",
+        "perf_tbranch_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_3": [
+        "csr_save_cause_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int",
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_4": [
+        "csr_save_cause_o",
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_5": [
+        "csr_restore_dret_id_o",
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_6": [
+        "pc_mux_o",
+        "pc_set_o",
+        "perf_jump_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_7": [
+        "nt_branch_mispredict_o",
+        "pc_mux_o",
+        "pc_set_o",
+        "perf_jump_o",
+        "perf_tbranch_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_8": [
+        "pc_mux_o",
+        "pc_set_o",
+        "perf_tbranch_o"
+      ],
+      "<embedded>::ibex_controller.u_cf_assert._assert_9": [
+        "csr_restore_mret_id_o",
+        "pc_mux_o",
+        "pc_set_o"
+      ]
+    },
+    "csr": {
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_1": [
+        "csr_access_i",
+        "csr_op_i",
+        "csr_wr",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write",
+        "priv_lvl_q",
+        "priv_mode_id_o"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_10": [
+        "csr_access_i",
+        "csr_addr",
+        "csr_addr_i",
+        "dbg_csr",
+        "illegal_csr",
+        "illegal_csr_dbg",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write",
+        "priv_lvl_q",
+        "priv_mode_id_o"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_2": [
+        "csr_access_i",
+        "csr_addr",
+        "csr_addr_i",
+        "csr_op_i",
+        "csr_wr",
+        "dbg_csr",
+        "illegal_csr",
+        "illegal_csr_dbg",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write",
+        "priv_lvl_q",
+        "priv_mode_id_o"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_3": [
+        "csr_access_i",
+        "csr_addr_i",
+        "csr_rdata_int",
+        "csr_rdata_o",
+        "hart_id_i",
+        "irq_external",
+        "irq_fast",
+        "irq_software",
+        "irq_timer",
+        "mcountinhibit_q",
+        "mhpmcounter_idx"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_4": [
+        "csr_access_i",
+        "illegal_csr_insn_o"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_5": [
+        "csr_access_i",
+        "csr_addr",
+        "csr_addr_i",
+        "dbg_csr",
+        "illegal_csr",
+        "illegal_csr_dbg",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write",
+        "priv_lvl_q",
+        "priv_mode_id_o"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_6": [
+        "csr_access_i",
+        "csr_addr_i",
+        "csr_rdata_int",
+        "csr_rdata_o",
+        "irq_external",
+        "irq_fast",
+        "irq_software",
+        "irq_timer",
+        "mcountinhibit_q",
+        "mhpmcounter_idx"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_7": [
+        "csr_access_i",
+        "csr_addr_i",
+        "csr_rdata_int",
+        "csr_rdata_o",
+        "mcountinhibit_q",
+        "mhpmcounter_idx"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_8": [
+        "csr_access_i",
+        "csr_addr",
+        "csr_addr_i",
+        "csr_op_i",
+        "csr_wr",
+        "dbg_csr",
+        "illegal_csr",
+        "illegal_csr_dbg",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write"
+      ],
+      "<embedded>::ibex_cs_registers.u_csr_assert._assert_9": [
+        "csr_access_i",
+        "csr_addr",
+        "csr_addr_i",
+        "dbg_csr",
+        "debug_mode_i",
+        "illegal_csr",
+        "illegal_csr_dbg",
+        "illegal_csr_insn_o",
+        "illegal_csr_priv",
+        "illegal_csr_write"
+      ]
+    },
+    "do": {
+      "<embedded>::ibex_controller.u_do_assert._assert_1": [
+        "ctrl_fsm_cs",
+        "debug_csr_save_o",
+        "debug_mode_entering_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_do_assert._assert_2": [
+        "csr_restore_dret_id_o",
+        "ctrl_fsm_cs",
+        "debug_mode_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_do_assert._assert_3": [
+        "ctrl_fsm_cs",
+        "debug_mode_entering_o",
+        "debug_mode_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_do_assert._assert_4": [
+        "csr_restore_dret_id_o",
+        "ctrl_fsm_cs",
+        "debug_mode_o",
+        "debug_mode_q"
+      ]
+    },
+    "eti": {
+      "<embedded>::ibex_controller.u_eti_assert._assert_1": [
+        "ctrl_fsm_cs",
+        "ebrk_insn",
+        "ebrk_insn_i",
+        "ecall_insn",
+        "ecall_insn_i",
+        "exc_req_d",
+        "id_exception_o",
+        "illegal_insn_d",
+        "illegal_insn_i",
+        "instr_fetch_err",
+        "instr_fetch_err_i"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_10": [
+        "csr_restore_dret_id_o",
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_11": [
+        "csr_save_cause_o",
+        "csr_save_if_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_12": [
+        "csr_save_id_o",
+        "csr_save_if_o",
+        "csr_save_wb_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_13": [
+        "csr_save_cause_o",
+        "csr_save_wb_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_14": [
+        "csr_save_cause_o",
+        "csr_save_wb_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_15": [
+        "csr_save_cause_o",
+        "csr_save_wb_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_16": [
+        "csr_save_id_o",
+        "csr_save_wb_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_17": [
+        "csr_save_cause_o",
+        "debug_csr_save_o",
+        "pc_mux_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_2": [
+        "csr_mtval_o",
+        "csr_save_cause_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "lsu_addr_last_i"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_3": [
+        "ctrl_fsm_cs",
+        "id_exception_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "wb_exception_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_4": [
+        "csr_restore_mret_id_o",
+        "pc_mux_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_5": [
+        "csr_save_cause_o",
+        "pc_set_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_6": [
+        "csr_save_cause_o",
+        "csr_save_if_o",
+        "debug_csr_save_o",
+        "irq_ext",
+        "irq_int"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_7": [
+        "csr_mtval_o",
+        "csr_save_cause_o",
+        "irq_ext",
+        "irq_int",
+        "lower_cause",
+        "lsu_addr_last_i"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_8": [
+        "csr_restore_mret_id_o",
+        "pc_mux_o"
+      ],
+      "<embedded>::ibex_controller.u_eti_assert._assert_9": [
+        "csr_restore_dret_id_o",
+        "csr_restore_mret_id_o"
+      ]
+    },
+    "ie": {
+      "<embedded>::ibex_id_stage.u_ie_assert._assert_1": [
+        "id_fsm_q",
+        "instr_done",
+        "instr_executing",
+        "instr_executing_spec",
+        "instr_first_cycle",
+        "instr_id_done_o",
+        "instr_valid_i",
+        "stall_alu",
+        "stall_branch",
+        "stall_id",
+        "stall_jump",
+        "stall_mem",
+        "stall_multdiv"
+      ],
+      "<embedded>::ibex_id_stage.u_ie_assert._assert_2": [
+        "en_wb_o",
+        "id_in_ready_o",
+        "instr_done",
+        "instr_type_wb_o"
+      ]
+    },
+    "ma": {
+      "<embedded>::ibex_load_store_unit.u_ma_assert._assert_1": [
+        "data_be",
+        "data_be_o",
+        "data_req_o",
+        "data_wdata",
+        "data_wdata_o",
+        "data_we_o",
+        "lsu_wdata_i",
+        "lsu_we_i"
+      ],
+      "<embedded>::ibex_load_store_unit.u_ma_assert._assert_2": [
+        "load_err_o",
+        "load_resp_intg_err_o",
+        "lsu_rdata_valid_o"
+      ],
+      "<embedded>::ibex_load_store_unit.u_ma_assert._assert_3": [
+        "data_addr_o",
+        "data_addr_w_aligned",
+        "data_req_o"
+      ]
+    },
+    "mt": {
+      "<embedded>::ibex_controller.u_mt_assert._assert_1": [
+        "csr_restore_mret_id_o",
+        "ctrl_fsm_cs",
+        "debug_mode_entering_o",
+        "exc_req_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_10": [
+        "csr_restore_dret_id_o",
+        "ctrl_fsm_cs",
+        "debug_mode_entering_o",
+        "exc_req_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_2": [
+        "csr_restore_dret_id_o",
+        "ctrl_fsm_cs",
+        "debug_mode_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_3": [
+        "csr_restore_mret_id_o",
+        "csr_save_cause_o"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_4": [
+        "ctrl_fsm_cs",
+        "debug_mode_entering_o",
+        "debug_mode_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_5": [
+        "debug_mode_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_6": [
+        "csr_restore_dret_id_o",
+        "csr_save_cause_o"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_7": [
+        "csr_save_cause_o",
+        "irq_ext",
+        "irq_int"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_8": [
+        "ctrl_fsm_cs",
+        "debug_csr_save_o",
+        "debug_mode_entering_o",
+        "debug_mode_q"
+      ],
+      "<embedded>::ibex_controller.u_mt_assert._assert_9": [
+        "csr_restore_dret_id_o",
+        "csr_restore_mret_id_o"
+      ]
+    },
+    "pmp": {
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_1": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "debug_mode_i",
+        "pmp_req_addr_i",
+        "pmp_req_err_o"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_10": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "debug_mode_i",
+        "pmp_req_addr_i",
+        "pmp_req_err_o"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_2": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "debug_mode_i",
+        "pmp_req_addr_i",
+        "pmp_req_err_o"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_3": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "priv_mode_i"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_4": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "priv_mode_i"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_5": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "debug_mode_i",
+        "pmp_req_addr_i",
+        "pmp_req_err_o"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_6": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "pmp_req_type_i",
+        "priv_mode_i"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_7": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "pmp_req_type_i",
+        "priv_mode_i"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_8": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "pmp_req_type_i",
+        "priv_mode_i"
+      ],
+      "<embedded>::ibex_pmp_fpv.a_pmp_SEC_9": [
+        "access_fault_check_res",
+        "debug_mode_allowed_access",
+        "mml",
+        "mmwp",
+        "mode",
+        "pmp_req_err_o",
+        "priv_mode_i"
+      ]
+    },
+    "ru": {
+      "<embedded>::ibex_wb_stage.u_ru_assert._assert_1": [
+        "rf_waddr_id_i",
+        "rf_waddr_wb_o",
+        "rf_wdata_wb_mux_we",
+        "rf_we_wb_o"
+      ],
+      "<embedded>::ibex_wb_stage.u_ru_assert._assert_2": [
+        "rf_wdata_id_i",
+        "rf_wdata_lsu_i",
+        "rf_wdata_wb_mux",
+        "rf_wdata_wb_mux_we",
+        "rf_wdata_wb_o",
+        "rf_we_id_i",
+        "rf_we_lsu_i",
+        "rf_we_wb_o"
+      ]
+    },
+    "ie_ex": {
+      "<embedded>::ibex_ex_block.u_ie_ex_assert._assert_1": [
+        "branch_decision_o",
+        "comparison_result_o",
+        "div_sel_i",
+        "expected_decision",
+        "is_branch_cmp",
+        "mult_sel_i"
+      ]
+    }
+  }
+}

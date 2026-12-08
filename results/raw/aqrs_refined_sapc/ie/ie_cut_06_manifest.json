@@ -1,0 +1,404 @@
+{
+ "session": "ie_cut_06",
+ "module": "ie",
+ "kind": "cut",
+ "cut_signal": "instr_id_done_o",
+ "cut_kind": "driven",
+ "stopat": [
+  "instr_id_done_o"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "instr_id_done_o",
+   "dst": "u_ie_fail.fail_ie_SEC_1",
+   "s": "instr_id_done_o",
+   "A": "ie_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "instr_id_done_o",
+   "dst": "u_ie_fail.fail_ie_SEC_2",
+   "s": "instr_id_done_o",
+   "A": "ie_SEC_2"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "instr_valid_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_valid_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "instr_rdata_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_rdata_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "instr_rdata_alu_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_rdata_alu_i"
+  },
+  {
+   "name": "sapc_wit_00004",
+   "q": "WIT",
+   "src": "instr_rdata_c_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_rdata_c_i"
+  },
+  {
+   "name": "sapc_wit_00005",
+   "q": "WIT",
+   "src": "instr_is_compressed_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_is_compressed_i"
+  },
+  {
+   "name": "sapc_wit_00006",
+   "q": "WIT",
+   "src": "instr_bp_taken_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_bp_taken_i"
+  },
+  {
+   "name": "sapc_wit_00007",
+   "q": "WIT",
+   "src": "instr_exec_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_exec_i"
+  },
+  {
+   "name": "sapc_wit_00008",
+   "q": "WIT",
+   "src": "branch_decision_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "branch_decision_i"
+  },
+  {
+   "name": "sapc_wit_00009",
+   "q": "WIT",
+   "src": "illegal_c_insn_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "illegal_c_insn_i"
+  },
+  {
+   "name": "sapc_wit_00010",
+   "q": "WIT",
+   "src": "instr_fetch_err_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_fetch_err_i"
+  },
+  {
+   "name": "sapc_wit_00011",
+   "q": "WIT",
+   "src": "instr_fetch_err_plus2_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "instr_fetch_err_plus2_i"
+  },
+  {
+   "name": "sapc_wit_00012",
+   "q": "WIT",
+   "src": "pc_id_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "pc_id_i"
+  },
+  {
+   "name": "sapc_wit_00013",
+   "q": "WIT",
+   "src": "ex_valid_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "ex_valid_i"
+  },
+  {
+   "name": "sapc_wit_00014",
+   "q": "WIT",
+   "src": "lsu_resp_valid_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_resp_valid_i"
+  },
+  {
+   "name": "sapc_wit_00015",
+   "q": "WIT",
+   "src": "imd_val_we_ex_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "imd_val_we_ex_i"
+  },
+  {
+   "name": "sapc_wit_00016",
+   "q": "WIT",
+   "src": "imd_val_d_ex_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "imd_val_d_ex_i"
+  },
+  {
+   "name": "sapc_wit_00017",
+   "q": "WIT",
+   "src": "priv_mode_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "priv_mode_i"
+  },
+  {
+   "name": "sapc_wit_00018",
+   "q": "WIT",
+   "src": "csr_mstatus_tw_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "csr_mstatus_tw_i"
+  },
+  {
+   "name": "sapc_wit_00019",
+   "q": "WIT",
+   "src": "illegal_csr_insn_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "illegal_csr_insn_i"
+  },
+  {
+   "name": "sapc_wit_00020",
+   "q": "WIT",
+   "src": "data_ind_timing_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "data_ind_timing_i"
+  },
+  {
+   "name": "sapc_wit_00021",
+   "q": "WIT",
+   "src": "lsu_req_done_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_req_done_i"
+  },
+  {
+   "name": "sapc_wit_00022",
+   "q": "WIT",
+   "src": "lsu_addr_incr_req_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_addr_incr_req_i"
+  },
+  {
+   "name": "sapc_wit_00023",
+   "q": "WIT",
+   "src": "lsu_addr_last_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_addr_last_i"
+  },
+  {
+   "name": "sapc_wit_00024",
+   "q": "WIT",
+   "src": "csr_mstatus_mie_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "csr_mstatus_mie_i"
+  },
+  {
+   "name": "sapc_wit_00025",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "irq_pending_i"
+  },
+  {
+   "name": "sapc_wit_00026",
+   "q": "WIT",
+   "src": "irqs_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "irqs_i"
+  },
+  {
+   "name": "sapc_wit_00027",
+   "q": "WIT",
+   "src": "irq_nm_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "irq_nm_i"
+  },
+  {
+   "name": "sapc_wit_00028",
+   "q": "WIT",
+   "src": "lsu_load_err_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_load_err_i"
+  },
+  {
+   "name": "sapc_wit_00029",
+   "q": "WIT",
+   "src": "lsu_load_resp_intg_err_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_load_resp_intg_err_i"
+  },
+  {
+   "name": "sapc_wit_00030",
+   "q": "WIT",
+   "src": "lsu_store_err_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_store_err_i"
+  },
+  {
+   "name": "sapc_wit_00031",
+   "q": "WIT",
+   "src": "lsu_store_resp_intg_err_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "lsu_store_resp_intg_err_i"
+  },
+  {
+   "name": "sapc_wit_00032",
+   "q": "WIT",
+   "src": "debug_req_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "debug_req_i"
+  },
+  {
+   "name": "sapc_wit_00033",
+   "q": "WIT",
+   "src": "debug_single_step_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "debug_single_step_i"
+  },
+  {
+   "name": "sapc_wit_00034",
+   "q": "WIT",
+   "src": "debug_ebreakm_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "debug_ebreakm_i"
+  },
+  {
+   "name": "sapc_wit_00035",
+   "q": "WIT",
+   "src": "debug_ebreaku_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "debug_ebreaku_i"
+  },
+  {
+   "name": "sapc_wit_00036",
+   "q": "WIT",
+   "src": "trigger_match_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "trigger_match_i"
+  },
+  {
+   "name": "sapc_wit_00037",
+   "q": "WIT",
+   "src": "result_ex_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "result_ex_i"
+  },
+  {
+   "name": "sapc_wit_00038",
+   "q": "WIT",
+   "src": "csr_rdata_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "csr_rdata_i"
+  },
+  {
+   "name": "sapc_wit_00039",
+   "q": "WIT",
+   "src": "rf_rdata_a_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "rf_rdata_a_i"
+  },
+  {
+   "name": "sapc_wit_00040",
+   "q": "WIT",
+   "src": "rf_rdata_b_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "rf_rdata_b_i"
+  },
+  {
+   "name": "sapc_wit_00041",
+   "q": "WIT",
+   "src": "rf_waddr_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "rf_waddr_wb_i"
+  },
+  {
+   "name": "sapc_wit_00042",
+   "q": "WIT",
+   "src": "rf_wdata_fwd_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "rf_wdata_fwd_wb_i"
+  },
+  {
+   "name": "sapc_wit_00043",
+   "q": "WIT",
+   "src": "rf_write_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "rf_write_wb_i"
+  },
+  {
+   "name": "sapc_wit_00044",
+   "q": "WIT",
+   "src": "ready_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "ready_wb_i"
+  },
+  {
+   "name": "sapc_wit_00045",
+   "q": "WIT",
+   "src": "outstanding_load_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "outstanding_load_wb_i"
+  },
+  {
+   "name": "sapc_wit_00046",
+   "q": "WIT",
+   "src": "outstanding_store_wb_i",
+   "dst": "instr_id_done_o",
+   "s": "instr_id_done_o",
+   "i": "outstanding_store_wb_i"
+  }
+ ],
+ "report": "results/raw/aqrs_refined_sapc/ie/ie_cut_06_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_1",
+  "ie_SEC_2"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_refined/sapc/ie_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

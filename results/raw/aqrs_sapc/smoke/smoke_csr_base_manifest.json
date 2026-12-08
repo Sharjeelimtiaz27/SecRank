@@ -1,0 +1,50 @@
+{
+ "session": "smoke_csr_base",
+ "module": "smoke",
+ "kind": "base",
+ "cut_signal": "",
+ "cut_kind": "",
+ "stopat": [],
+ "queries": [
+  {
+   "name": "sapc_q1_00001",
+   "q": "Q1",
+   "src": "hart_id_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "hart_id_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00002",
+   "q": "Q1",
+   "src": "csr_addr_i",
+   "dst": "illegal_csr_insn_o",
+   "i": "csr_addr_i",
+   "s": "illegal_csr_insn_o"
+  },
+  {
+   "name": "sapc_q1_00003",
+   "q": "Q1",
+   "src": "csr_op_i",
+   "dst": "priv_mode_id_o",
+   "i": "csr_op_i",
+   "s": "priv_mode_id_o"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/smoke/smoke_csr_base_results.txt",
+ "fpv_assertions": [
+  "csr_SEC_1",
+  "csr_SEC_2",
+  "csr_SEC_3",
+  "csr_SEC_4",
+  "csr_SEC_5",
+  "csr_SEC_6",
+  "csr_SEC_7",
+  "csr_SEC_8",
+  "csr_SEC_9",
+  "csr_SEC_10"
+ ],
+ "logical_module": "csr",
+ "tcl": "jasper/sapc/smoke_sapc.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

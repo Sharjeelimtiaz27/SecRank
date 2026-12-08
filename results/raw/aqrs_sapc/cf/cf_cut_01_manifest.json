@@ -1,0 +1,116 @@
+{
+ "session": "cf_cut_01",
+ "module": "cf",
+ "kind": "cut",
+ "cut_signal": "branch_set_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_cf_assert.branch_set_i",
+  "u_cf_fail.branch_set_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_1",
+   "s": "branch_set_i",
+   "A": "cf_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_2",
+   "s": "branch_set_i",
+   "A": "cf_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_3",
+   "s": "branch_set_i",
+   "A": "cf_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_4",
+   "s": "branch_set_i",
+   "A": "cf_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_5",
+   "s": "branch_set_i",
+   "A": "cf_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_6",
+   "s": "branch_set_i",
+   "A": "cf_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_7",
+   "s": "branch_set_i",
+   "A": "cf_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_8",
+   "s": "branch_set_i",
+   "A": "cf_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_cf_fail.branch_set_i",
+   "dst": "u_cf_fail.fail_cf_SEC_9",
+   "s": "branch_set_i",
+   "A": "cf_SEC_9"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "branch_set_i",
+   "dst": "u_cf_assert.branch_set_i",
+   "s": "branch_set_i",
+   "i": "branch_set_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "branch_set_i",
+   "dst": "u_cf_fail.branch_set_i",
+   "s": "branch_set_i",
+   "i": "branch_set_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/cf/cf_cut_01_results.txt",
+ "fpv_assertions": [
+  "cf_SEC_1",
+  "cf_SEC_2",
+  "cf_SEC_3",
+  "cf_SEC_4",
+  "cf_SEC_5",
+  "cf_SEC_6",
+  "cf_SEC_7",
+  "cf_SEC_8",
+  "cf_SEC_9"
+ ],
+ "note": "",
+ "tcl": "build/sapc/cf_cut_01.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

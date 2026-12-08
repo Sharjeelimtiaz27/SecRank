@@ -1,0 +1,28 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+-----------------------------------------------------------------------------------------------------------------------------------
+       Name                                                                       |    Result    |  Engine  |  Bound  |  Time    
+-----------------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]------------------------------------------------------------------------------------------------------------------
+[1]   ibex_ex_block_trojan_Availability.u_spec.spec_P_ex_valid                         cex             N             2    0.122 s      
+[2]   ibex_ex_block_trojan_Availability.u_spec.spec_P_ex_valid:precondition1           covered         N             1    0.122 s      
+[3]   ibex_ex_block_trojan_Availability.u_spec.spec_D_add                              proven          Hp     Infinite    0.153 s      
+[4]   ibex_ex_block_trojan_Availability.u_spec.spec_D_add:precondition1                covered         N             1    0.000 s      
+[5]   ibex_ex_block_trojan_Availability.u_spec.spec_D_sub                              proven          Hp     Infinite    0.162 s      
+[6]   ibex_ex_block_trojan_Availability.u_spec.spec_D_sub:precondition1                covered         N             1    0.122 s      
+[7]   ibex_ex_block_trojan_Availability.u_spec.spec_D_xor                              proven          Hp     Infinite    0.163 s      
+[8]   ibex_ex_block_trojan_Availability.u_spec.spec_D_xor:precondition1                covered         N             1    0.000 s      
+[9]   ibex_ex_block_trojan_Availability.u_spec.spec_D_or                               proven          Hp     Infinite    0.163 s      
+[10]  ibex_ex_block_trojan_Availability.u_spec.spec_D_or:precondition1                 covered         N             1    0.002 s      
+[11]  ibex_ex_block_trojan_Availability.u_spec.spec_D_and                              proven          Hp     Infinite    0.176 s      
+[12]  ibex_ex_block_trojan_Availability.u_spec.spec_D_and:precondition1                covered         N         1 - 2    0.122 s      

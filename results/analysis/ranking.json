@@ -1,0 +1,49 @@
+{
+ "seed": 20261118,
+ "definition": "AQS = (AER + SAPC) / 2",
+ "scores": {
+  "aer": {
+   "auc": 0.5697674418604651,
+   "ci95": [
+    0.43348837209302327,
+    0.6990813953488371
+   ],
+   "p_one_sided": 0.1705829417058294
+  },
+  "sapc": {
+   "auc": 0.7962790697674419,
+   "ci95": [
+    0.6772093023255814,
+    0.897220930232558
+   ],
+   "p_one_sided": 9.999000099990002e-05
+  },
+  "aqs": {
+   "auc": 0.7516279069767442,
+   "ci95": [
+    0.6265116279069768,
+    0.8567558139534882
+   ],
+   "p_one_sided": 0.0004999500049995
+  }
+ },
+ "top_bottom_10": {
+  "top": {
+   "detecting_min": 8,
+   "detecting_max": 8,
+   "tied_at_cut": 2
+  },
+  "bottom": {
+   "detecting_min": 0,
+   "detecting_max": 0,
+   "tied_at_cut": 1
+  }
+ },
+ "n_assertions": 68,
+ "n_detecting": 25,
+ "chance_top_10": {
+  "detecting_in_top_10": 8,
+  "p_random_10_at_least_as_many": 0.003672468285715334
+ },
+ "spearman_aer_sapc": 0.10744480420227956
+}

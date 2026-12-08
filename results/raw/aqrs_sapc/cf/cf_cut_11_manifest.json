@@ -1,0 +1,116 @@
+{
+ "session": "cf_cut_11",
+ "module": "cf",
+ "kind": "cut",
+ "cut_signal": "irq_pending_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_cf_assert.irq_pending_i",
+  "u_cf_fail.irq_pending_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_1",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_2",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_3",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_4",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_5",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_6",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_7",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_8",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_cf_fail.irq_pending_i",
+   "dst": "u_cf_fail.fail_cf_SEC_9",
+   "s": "irq_pending_i",
+   "A": "cf_SEC_9"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "u_cf_assert.irq_pending_i",
+   "s": "irq_pending_i",
+   "i": "irq_pending_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "u_cf_fail.irq_pending_i",
+   "s": "irq_pending_i",
+   "i": "irq_pending_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/cf/cf_cut_11_results.txt",
+ "fpv_assertions": [
+  "cf_SEC_1",
+  "cf_SEC_2",
+  "cf_SEC_3",
+  "cf_SEC_4",
+  "cf_SEC_5",
+  "cf_SEC_6",
+  "cf_SEC_7",
+  "cf_SEC_8",
+  "cf_SEC_9"
+ ],
+ "note": "",
+ "tcl": "build/sapc/cf_cut_11.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

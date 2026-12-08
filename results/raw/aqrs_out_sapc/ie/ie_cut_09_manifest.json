@@ -1,0 +1,62 @@
+{
+ "session": "ie_cut_09",
+ "module": "ie",
+ "kind": "cut",
+ "cut_signal": "instr_valid_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_gc.instr_valid_i",
+  "u_ie_assert.instr_valid_i",
+  "u_ie_fail.instr_valid_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ie_fail.instr_valid_i",
+   "dst": "u_ie_fail.fail_ie_SEC_1",
+   "s": "instr_valid_i",
+   "A": "ie_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_ie_fail.instr_valid_i",
+   "dst": "u_ie_fail.fail_ie_SEC_2",
+   "s": "instr_valid_i",
+   "A": "ie_SEC_2"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "instr_valid_i",
+   "dst": "u_gc.instr_valid_i",
+   "s": "instr_valid_i",
+   "i": "instr_valid_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "instr_valid_i",
+   "dst": "u_ie_assert.instr_valid_i",
+   "s": "instr_valid_i",
+   "i": "instr_valid_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "instr_valid_i",
+   "dst": "u_ie_fail.instr_valid_i",
+   "s": "instr_valid_i",
+   "i": "instr_valid_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/ie/ie_cut_09_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_1",
+  "ie_SEC_2"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/ie_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

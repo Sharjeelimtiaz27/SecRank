@@ -1,0 +1,133 @@
+{
+ "session": "ma_cut_09",
+ "module": "ma",
+ "kind": "cut",
+ "cut_signal": "lsu_rdata_o",
+ "cut_kind": "driven",
+ "stopat": [
+  "lsu_rdata_o"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "lsu_rdata_o",
+   "dst": "u_ma_fail.fail_ma_SEC_1",
+   "s": "lsu_rdata_o",
+   "A": "ma_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "lsu_rdata_o",
+   "dst": "u_ma_fail.fail_ma_SEC_2",
+   "s": "lsu_rdata_o",
+   "A": "ma_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "lsu_rdata_o",
+   "dst": "u_ma_fail.fail_ma_SEC_3",
+   "s": "lsu_rdata_o",
+   "A": "ma_SEC_3"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "data_gnt_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "data_gnt_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "data_rvalid_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "data_rvalid_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "data_bus_err_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "data_bus_err_i"
+  },
+  {
+   "name": "sapc_wit_00004",
+   "q": "WIT",
+   "src": "data_pmp_err_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "data_pmp_err_i"
+  },
+  {
+   "name": "sapc_wit_00005",
+   "q": "WIT",
+   "src": "data_rdata_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "data_rdata_i"
+  },
+  {
+   "name": "sapc_wit_00006",
+   "q": "WIT",
+   "src": "lsu_we_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "lsu_we_i"
+  },
+  {
+   "name": "sapc_wit_00007",
+   "q": "WIT",
+   "src": "lsu_type_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "lsu_type_i"
+  },
+  {
+   "name": "sapc_wit_00008",
+   "q": "WIT",
+   "src": "lsu_wdata_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "lsu_wdata_i"
+  },
+  {
+   "name": "sapc_wit_00009",
+   "q": "WIT",
+   "src": "lsu_sign_ext_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "lsu_sign_ext_i"
+  },
+  {
+   "name": "sapc_wit_00010",
+   "q": "WIT",
+   "src": "lsu_req_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "lsu_req_i"
+  },
+  {
+   "name": "sapc_wit_00011",
+   "q": "WIT",
+   "src": "adder_result_ex_i",
+   "dst": "lsu_rdata_o",
+   "s": "lsu_rdata_o",
+   "i": "adder_result_ex_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/ma/ma_cut_09_results.txt",
+ "fpv_assertions": [
+  "ma_SEC_1",
+  "ma_SEC_2",
+  "ma_SEC_3"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/ma_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

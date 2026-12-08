@@ -1,0 +1,104 @@
+{
+ "session": "smoke_calib",
+ "module": "smoke",
+ "kind": "calib",
+ "cut_signal": "",
+ "cut_kind": "",
+ "stopat": [
+  "m",
+  "u_chk.c_i",
+  "y_out_o",
+  "u_sub.p_i",
+  "u_sub.t_o"
+ ],
+ "queries": [
+  {
+   "name": "sapc_cal_00001",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_pos_o",
+   "key": "pos"
+  },
+  {
+   "name": "sapc_cal_00002",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_none_o",
+   "key": "none"
+  },
+  {
+   "name": "sapc_cal_00003",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_mask_o",
+   "key": "mask"
+  },
+  {
+   "name": "sapc_cal_00004",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_seq_o",
+   "key": "seq"
+  },
+  {
+   "name": "sapc_cal_00005",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_cut_o",
+   "key": "cut_a"
+  },
+  {
+   "name": "sapc_cal_00006",
+   "q": "CAL",
+   "src": "m",
+   "dst": "y_cut_o",
+   "key": "cut_m"
+  },
+  {
+   "name": "sapc_cal_00007",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "y_byp_o",
+   "key": "byp"
+  },
+  {
+   "name": "sapc_cal_00008",
+   "q": "CAL",
+   "src": "s_q",
+   "dst": "y_seq_o",
+   "key": "int_src"
+  },
+  {
+   "name": "sapc_cal_00009",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "u_chk.f",
+   "key": "bind_pos"
+  },
+  {
+   "name": "sapc_cal_00010",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "u_chk.g",
+   "key": "bind_neg"
+  },
+  {
+   "name": "sapc_cal_00011",
+   "q": "CAL",
+   "src": "a_i",
+   "dst": "a_i",
+   "key": "self"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/smoke/smoke_calib_results.txt",
+ "fpv_assertions": [
+  "cal_fpv_cut",
+  "cal_fpv_keep",
+  "cal_fpv_out",
+  "cal_fpv_port",
+  "cal_fpv_sub_in",
+  "cal_fpv_sub_out"
+ ],
+ "tcl": "jasper/sapc/smoke_sapc.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

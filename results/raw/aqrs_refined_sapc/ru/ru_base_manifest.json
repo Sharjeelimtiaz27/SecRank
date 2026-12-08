@@ -1,0 +1,329 @@
+{
+ "session": "ru_base",
+ "module": "ru",
+ "kind": "base",
+ "cut_signal": "",
+ "cut_kind": "",
+ "stopat": [],
+ "queries": [
+  {
+   "name": "sapc_q1_00001",
+   "q": "Q1",
+   "src": "en_wb_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "en_wb_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00002",
+   "q": "Q1",
+   "src": "instr_type_wb_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "instr_type_wb_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00003",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "pc_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00004",
+   "q": "Q1",
+   "src": "instr_is_compressed_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "instr_is_compressed_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00005",
+   "q": "Q1",
+   "src": "instr_perf_count_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "instr_perf_count_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00006",
+   "q": "Q1",
+   "src": "rf_waddr_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "rf_waddr_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00007",
+   "q": "Q1",
+   "src": "rf_wdata_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "rf_wdata_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00008",
+   "q": "Q1",
+   "src": "rf_we_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "rf_we_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00009",
+   "q": "Q1",
+   "src": "dummy_instr_id_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "dummy_instr_id_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00010",
+   "q": "Q1",
+   "src": "rf_wdata_lsu_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "rf_wdata_lsu_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00011",
+   "q": "Q1",
+   "src": "rf_we_lsu_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "rf_we_lsu_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00012",
+   "q": "Q1",
+   "src": "lsu_resp_valid_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "lsu_resp_valid_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00013",
+   "q": "Q1",
+   "src": "lsu_resp_err_i",
+   "dst": "rf_waddr_wb_o",
+   "i": "lsu_resp_err_i",
+   "s": "rf_waddr_wb_o"
+  },
+  {
+   "name": "sapc_q1_00014",
+   "q": "Q1",
+   "src": "en_wb_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "en_wb_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00015",
+   "q": "Q1",
+   "src": "instr_type_wb_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "instr_type_wb_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00016",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "pc_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00017",
+   "q": "Q1",
+   "src": "instr_is_compressed_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "instr_is_compressed_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00018",
+   "q": "Q1",
+   "src": "instr_perf_count_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "instr_perf_count_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00019",
+   "q": "Q1",
+   "src": "rf_waddr_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "rf_waddr_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00020",
+   "q": "Q1",
+   "src": "rf_wdata_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "rf_wdata_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00021",
+   "q": "Q1",
+   "src": "rf_we_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "rf_we_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00022",
+   "q": "Q1",
+   "src": "dummy_instr_id_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "dummy_instr_id_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00023",
+   "q": "Q1",
+   "src": "rf_wdata_lsu_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "rf_wdata_lsu_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00024",
+   "q": "Q1",
+   "src": "rf_we_lsu_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "rf_we_lsu_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00025",
+   "q": "Q1",
+   "src": "lsu_resp_valid_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "lsu_resp_valid_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00026",
+   "q": "Q1",
+   "src": "lsu_resp_err_i",
+   "dst": "rf_wdata_wb_o",
+   "i": "lsu_resp_err_i",
+   "s": "rf_wdata_wb_o"
+  },
+  {
+   "name": "sapc_q1_00027",
+   "q": "Q1",
+   "src": "en_wb_i",
+   "dst": "rf_we_wb_o",
+   "i": "en_wb_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00028",
+   "q": "Q1",
+   "src": "instr_type_wb_i",
+   "dst": "rf_we_wb_o",
+   "i": "instr_type_wb_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00029",
+   "q": "Q1",
+   "src": "pc_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "pc_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00030",
+   "q": "Q1",
+   "src": "instr_is_compressed_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "instr_is_compressed_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00031",
+   "q": "Q1",
+   "src": "instr_perf_count_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "instr_perf_count_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00032",
+   "q": "Q1",
+   "src": "rf_waddr_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "rf_waddr_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00033",
+   "q": "Q1",
+   "src": "rf_wdata_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "rf_wdata_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00034",
+   "q": "Q1",
+   "src": "rf_we_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "rf_we_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00035",
+   "q": "Q1",
+   "src": "dummy_instr_id_i",
+   "dst": "rf_we_wb_o",
+   "i": "dummy_instr_id_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00036",
+   "q": "Q1",
+   "src": "rf_wdata_lsu_i",
+   "dst": "rf_we_wb_o",
+   "i": "rf_wdata_lsu_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00037",
+   "q": "Q1",
+   "src": "rf_we_lsu_i",
+   "dst": "rf_we_wb_o",
+   "i": "rf_we_lsu_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00038",
+   "q": "Q1",
+   "src": "lsu_resp_valid_i",
+   "dst": "rf_we_wb_o",
+   "i": "lsu_resp_valid_i",
+   "s": "rf_we_wb_o"
+  },
+  {
+   "name": "sapc_q1_00039",
+   "q": "Q1",
+   "src": "lsu_resp_err_i",
+   "dst": "rf_we_wb_o",
+   "i": "lsu_resp_err_i",
+   "s": "rf_we_wb_o"
+  }
+ ],
+ "report": "results/raw/aqrs_refined_sapc/ru/ru_base_results.txt",
+ "fpv_assertions": [
+  "ru_SEC_1",
+  "ru_SEC_2"
+ ],
+ "tcl": "jasper/aqrs_refined/sapc/ru_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

@@ -1,0 +1,8 @@
+top,logical_modules,n_assertions,types_present,missing_types,n_signal_gaps,signal_gaps
+ibex_controller,cf;do;eti;mt,40,FORM;PROGRESS;DATA;INVARIANT,READBACK;NONINTERFERENCE,36,branch_set_i;controller_run_o;csr_mstatus_mie_i;ctrl_fsm_cs;debug_csr_save_o;debug_mode_o;debug_mode_q;debug_req_i;debug_single_step_i;ebrk_insn_i;exc_cause_o;exc_pc_mux_o;exc_req_q;handle_irq;id_exception_o;illegal_insn_q;instr_bp_taken_i;instr_i;irq_ext;irq_int;irq_nm_ext_i;irq_pending_i;irqs_i;jump_set_i;load_err_i;lower_cause;mem_resp_intg_err_i;mret_insn_i;nmi_mode_o;nmi_mode_q;nt_branch_mispredict_o;pc_id_i;priv_mode_i;ready_wb_i;store_err_i;wb_exception_o
+ibex_cs_registers,csr,10,DATA;INVARIANT,FORM;PROGRESS;READBACK;NONINTERFERENCE,8,csr_op_en_i;irq_external;irq_fast;irq_software;irq_timer;mcountinhibit_q;mhpmcounter_idx;priv_lvl_q
+ibex_load_store_unit,ma,3,DATA;INVARIANT,FORM;PROGRESS;READBACK;NONINTERFERENCE,8,adder_result_ex_i;data_req_o;data_we_o;lsu_rdata_o;lsu_req_i;lsu_sign_ext_i;lsu_type_i;lsu_we_i
+ibex_id_stage,ie,2,FORM;PROGRESS,DATA;READBACK;INVARIANT;NONINTERFERENCE,15,alu_operand_a_ex_o;alu_operand_b_ex_o;alu_operator_ex_o;en_wb_o;id_fsm_q;id_in_ready_o;instr_first_cycle;instr_rdata_i;ready_wb_i;stall_alu;stall_branch;stall_id;stall_jump;stall_mem;stall_multdiv
+ibex_ex_block,ie_ex,1,DATA,FORM;PROGRESS;READBACK;INVARIANT;NONINTERFERENCE,3,comparison_result_o;expected_decision;is_branch_cmp
+ibex_wb_stage,ru,2,DATA,FORM;PROGRESS;READBACK;INVARIANT;NONINTERFERENCE,1,rf_we_wb_o
+ibex_pmp,pmp,10,INVARIANT,FORM;PROGRESS;DATA;READBACK;NONINTERFERENCE,8,access_fault_check_res;debug_mode_allowed_access;mml;mmwp;mode;pmp_req_type_i;region_basic_perm_check;region_perm_check

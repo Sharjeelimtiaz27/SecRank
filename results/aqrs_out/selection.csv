@@ -1,0 +1,92 @@
+top,output,n_pairs,selected
+ibex_controller,instr_valid_clear_o,24,no template
+ibex_controller,debug_cause_o,24,no template
+ibex_controller,flush_id_o,24,no template
+ibex_cs_registers,priv_mode_lsu_o,11,spec_A_priv_lsu(spec6)
+ibex_cs_registers,csr_mstatus_tw_o,11,no template
+ibex_cs_registers,csr_mtvec_o,13,spec_A_mtvec_low(spec6)
+ibex_cs_registers,irq_pending_o,15,no template
+ibex_cs_registers,irqs_o,15,no template
+ibex_cs_registers,csr_mstatus_mie_o,11,no template
+ibex_cs_registers,csr_mepc_o,17,spec_A_mepc_lsb(spec6)
+ibex_cs_registers,csr_mtval_o,12,no template
+ibex_cs_registers,csr_depc_o,17,spec_A_depc_lsb(spec6)
+ibex_cs_registers,debug_single_step_o,11,no template
+ibex_cs_registers,debug_ebreakm_o,11,no template
+ibex_cs_registers,debug_ebreaku_o,11,no template
+ibex_cs_registers,double_fault_seen_o,12,no template
+ibex_load_store_unit,data_req_o,6,spec_P_lsu_issue(spec);spec_P_obi_hold(spec)
+ibex_load_store_unit,data_we_o,1,no template
+ibex_load_store_unit,addr_incr_req_o,6,no template
+ibex_load_store_unit,addr_last_o,7,no template
+ibex_load_store_unit,lsu_req_done_o,6,no template
+ibex_load_store_unit,lsu_resp_valid_o,6,no template
+ibex_load_store_unit,store_err_o,8,no template
+ibex_load_store_unit,perf_load_o,7,no template
+ibex_load_store_unit,perf_store_o,7,no template
+ibex_id_stage,ctrl_busy_o,24,no template
+ibex_id_stage,illegal_insn_o,24,spec_A_ill_csr(spec);spec_A_ill_dret(spec);spec_A_ill_mret(spec);spec_A_ill_ones(spec);spec_A_ill_wfi_tw(spec);spec_A_ill_zero(spec)
+ibex_id_stage,instr_req_o,24,no template
+ibex_id_stage,instr_first_cycle_id_o,24,no template
+ibex_id_stage,instr_valid_clear_o,24,no template
+ibex_id_stage,icache_inval_o,24,no template
+ibex_id_stage,pc_set_o,24,no template
+ibex_id_stage,pc_mux_o,24,no template
+ibex_id_stage,exc_pc_mux_o,24,no template
+ibex_id_stage,exc_cause_o,25,no template
+ibex_id_stage,imd_val_q_ex_o,2,no template
+ibex_id_stage,mult_en_ex_o,24,no template
+ibex_id_stage,div_en_ex_o,24,no template
+ibex_id_stage,mult_sel_ex_o,1,no template
+ibex_id_stage,div_sel_ex_o,1,no template
+ibex_id_stage,multdiv_operator_ex_o,1,no template
+ibex_id_stage,multdiv_signed_mode_ex_o,1,no template
+ibex_id_stage,multdiv_operand_a_ex_o,1,no template
+ibex_id_stage,multdiv_operand_b_ex_o,1,no template
+ibex_id_stage,multdiv_ready_id_o,1,no template
+ibex_id_stage,csr_access_o,2,no template
+ibex_id_stage,csr_op_o,1,no template
+ibex_id_stage,csr_addr_o,1,no template
+ibex_id_stage,csr_op_en_o,24,no template
+ibex_id_stage,csr_save_if_o,24,no template
+ibex_id_stage,csr_save_id_o,24,no template
+ibex_id_stage,csr_restore_mret_id_o,24,no template
+ibex_id_stage,csr_restore_dret_id_o,24,no template
+ibex_id_stage,csr_save_cause_o,24,no template
+ibex_id_stage,csr_mtval_o,29,no template
+ibex_id_stage,lsu_we_o,2,no template
+ibex_id_stage,lsu_type_o,1,no template
+ibex_id_stage,lsu_sign_ext_o,1,no template
+ibex_id_stage,lsu_wdata_o,1,spec_D_store_rs2(spec)
+ibex_id_stage,nmi_mode_o,24,no template
+ibex_id_stage,expecting_load_resp_o,24,no template
+ibex_id_stage,expecting_store_resp_o,24,no template
+ibex_id_stage,debug_mode_o,24,no template
+ibex_id_stage,debug_mode_entering_o,24,no template
+ibex_id_stage,debug_cause_o,24,no template
+ibex_id_stage,debug_csr_save_o,24,no template
+ibex_id_stage,rf_raddr_a_o,1,no template
+ibex_id_stage,rf_raddr_b_o,1,no template
+ibex_id_stage,rf_ren_a_o,5,no template
+ibex_id_stage,rf_ren_b_o,5,no template
+ibex_id_stage,rf_waddr_id_o,1,no template
+ibex_id_stage,rf_wdata_id_o,3,no template
+ibex_id_stage,rf_we_id_o,24,spec_P_rtype_writes(spec)
+ibex_id_stage,en_wb_o,24,no template
+ibex_id_stage,instr_perf_count_id_o,4,no template
+ibex_id_stage,perf_jump_o,24,no template
+ibex_id_stage,perf_branch_o,24,no template
+ibex_id_stage,perf_tbranch_o,24,no template
+ibex_id_stage,perf_dside_wait_o,24,no template
+ibex_id_stage,perf_mul_wait_o,24,no template
+ibex_id_stage,perf_div_wait_o,24,no template
+ibex_ex_block,imd_val_we_o,11,no template
+ibex_ex_block,imd_val_d_o,14,no template
+ibex_ex_block,alu_adder_result_ex_o,11,no template
+ibex_ex_block,result_ex_o,11,spec_D_add(spec);spec_D_and(spec);spec_D_or(spec);spec_D_sub(spec);spec_D_xor(spec)
+ibex_ex_block,branch_target_o,11,no template
+ibex_ex_block,ex_valid_o,11,spec_P_ex_valid(spec)
+ibex_wb_stage,perf_instr_ret_wb_o,4,no template
+ibex_wb_stage,perf_instr_ret_compressed_wb_o,5,no template
+ibex_wb_stage,rf_we_wb_o,2,spec_P_we_id(spec);spec_P_we_lsu(spec)
+ibex_wb_stage,dummy_instr_wb_o,1,no template

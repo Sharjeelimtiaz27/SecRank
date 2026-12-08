@@ -1,0 +1,103 @@
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_1 5 ebrk_insn_i ecall_insn_i id_exception_o illegal_insn_i instr_fetch_err_i
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_1 5 ebrk_insn_i ecall_insn_i id_exception_o illegal_insn_i instr_fetch_err_i
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_1 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_1 13 ctrl_fsm_cs ebrk_insn ebrk_insn_i ecall_insn ecall_insn_i exc_req_d id_exception_o illegal_insn_d illegal_insn_i instr_fetch_err instr_fetch_err_i instr_valid_i wb_exception_o
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_1 37 csr_mtval_o csr_save_cause_o csr_save_id_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_d exc_req_q flush_id flush_id_o halt_if id_exception_o id_in_ready_o illegal_insn_d illegal_insn_i illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_clear_o irq_ext irq_int load_err_prio lower_cause pc_set_o retain_id special_req special_req_pc_change store_err_prio
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_1 11 ctrl_fsm_cs ebrk_insn ebrk_insn_i ecall_insn ecall_insn_i exc_req_d id_exception_o illegal_insn_d illegal_insn_i instr_fetch_err instr_fetch_err_i
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_10 3 csr_restore_dret_id_o pc_mux_o pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_10 3 csr_restore_dret_id_o pc_mux_o pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_10 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_10 41 branch_set_i csr_mstatus_mie_i csr_restore_dret_id_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q pc_mux_o pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_10 3 csr_restore_dret_id_o pc_mux_o pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_10 3 csr_restore_dret_id_o pc_mux_o pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_11 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_11 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_11 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_11 37 csr_mstatus_mie_i csr_save_cause_o csr_save_if_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_11 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_11 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_12 3 csr_save_id_o csr_save_if_o csr_save_wb_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_12 3 csr_save_id_o csr_save_if_o csr_save_wb_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_12 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_12 35 csr_mstatus_mie_i csr_save_id_o csr_save_if_o csr_save_wb_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_12 3 csr_save_id_o csr_save_if_o csr_save_wb_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_12 3 csr_save_id_o csr_save_if_o csr_save_wb_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_13 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_13 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_13 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_13 45 branch_set_i csr_mstatus_mie_i csr_save_cause_o csr_save_wb_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q lower_cause mret_insn mret_insn_i nmi_mode_q pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_13 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_13 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_14 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_14 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_14 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_14 45 branch_set_i csr_mstatus_mie_i csr_save_cause_o csr_save_wb_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q lower_cause mret_insn mret_insn_i nmi_mode_q pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_14 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_14 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_15 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_15 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_15 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_15 45 branch_set_i csr_mstatus_mie_i csr_save_cause_o csr_save_wb_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q lower_cause mret_insn mret_insn_i nmi_mode_q pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_15 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_15 7 csr_save_cause_o csr_save_wb_o debug_csr_save_o irq_ext irq_int lower_cause pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_16 2 csr_save_id_o csr_save_wb_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_16 2 csr_save_id_o csr_save_wb_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_16 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_16 25 csr_save_id_o csr_save_wb_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i load_err_prio load_err_q priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_16 2 csr_save_id_o csr_save_wb_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_16 2 csr_save_id_o csr_save_wb_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_17 3 csr_save_cause_o debug_csr_save_o pc_mux_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_17 3 csr_save_cause_o debug_csr_save_o pc_mux_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_17 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_17 39 csr_mstatus_mie_i csr_save_cause_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q pc_mux_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_17 3 csr_save_cause_o debug_csr_save_o pc_mux_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_17 3 csr_save_cause_o debug_csr_save_o pc_mux_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_2 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_2 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_2 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_2 44 csr_mstatus_mie_i csr_mtval_o csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_compressed_i instr_fetch_err instr_fetch_err_i instr_fetch_err_plus2_i instr_fetch_err_prio instr_i instr_is_compressed_i instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_nm_int_mtval irq_pending_i load_err_prio load_err_q lower_cause lsu_addr_last_i nmi_mode_q pc_id_i priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_2 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_2 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_3 5 id_exception_o irq_ext irq_int lower_cause wb_exception_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_3 5 id_exception_o irq_ext irq_int lower_cause wb_exception_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_3 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_3 16 ctrl_fsm_cs ebrk_insn ebrk_insn_i ecall_insn ecall_insn_i exc_req_d id_exception_o illegal_insn_d illegal_insn_i instr_fetch_err instr_fetch_err_i instr_valid_i irq_ext irq_int lower_cause wb_exception_o
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_3 7 ctrl_fsm_cs ctrl_fsm_ns id_exception_o irq_ext irq_int lower_cause wb_exception_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_3 6 ctrl_fsm_cs id_exception_o irq_ext irq_int lower_cause wb_exception_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_4 3 csr_restore_mret_id_o pc_mux_o pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_4 3 csr_restore_mret_id_o pc_mux_o pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_4 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_4 41 branch_set_i csr_mstatus_mie_i csr_restore_mret_id_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q pc_mux_o pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_4 3 csr_restore_mret_id_o pc_mux_o pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_4 3 csr_restore_mret_id_o pc_mux_o pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_5 2 csr_save_cause_o pc_set_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_5 2 csr_save_cause_o pc_set_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_5 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_5 40 branch_set_i csr_mstatus_mie_i csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i jump_set_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q pc_set_o priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_5 2 csr_save_cause_o pc_set_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_5 2 csr_save_cause_o pc_set_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_6 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_6 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_6 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_6 37 csr_mstatus_mie_i csr_save_cause_o csr_save_if_o ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_6 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_6 5 csr_save_cause_o csr_save_if_o debug_csr_save_o irq_ext irq_int
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_7 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_7 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_7 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_7 44 csr_mstatus_mie_i csr_mtval_o csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_compressed_i instr_fetch_err instr_fetch_err_i instr_fetch_err_plus2_i instr_fetch_err_prio instr_i instr_is_compressed_i instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_nm_int_mtval irq_pending_i load_err_prio load_err_q lower_cause lsu_addr_last_i nmi_mode_q pc_id_i priv_mode_i store_err_prio store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_7 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_7 6 csr_mtval_o csr_save_cause_o irq_ext irq_int lower_cause lsu_addr_last_i
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_8 2 csr_restore_mret_id_o pc_mux_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_8 2 csr_restore_mret_id_o pc_mux_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_8 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_8 11 csr_restore_mret_id_o ctrl_fsm_cs dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i pc_mux_o store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_8 2 csr_restore_mret_id_o pc_mux_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_8 2 csr_restore_mret_id_o pc_mux_o
+REFS eti <embedded>::ibex_controller.u_eti_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+FSEED eti <embedded>::ibex_controller.u_eti_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+ALIASFIX eti <embedded>::ibex_controller.u_eti_assert._assert_9 0 
+BWD eti <embedded>::ibex_controller.u_eti_assert._assert_9 11 csr_restore_dret_id_o csr_restore_mret_id_o ctrl_fsm_cs dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD eti <embedded>::ibex_controller.u_eti_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+CONE eti <embedded>::ibex_controller.u_eti_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+UNION eti 26 csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o csr_save_wb_o ctrl_fsm_cs debug_csr_save_o ebrk_insn ebrk_insn_i ecall_insn ecall_insn_i exc_req_d id_exception_o illegal_insn_d illegal_insn_i instr_fetch_err instr_fetch_err_i irq_ext irq_int lower_cause lsu_addr_last_i pc_mux_o pc_set_o wb_exception_o

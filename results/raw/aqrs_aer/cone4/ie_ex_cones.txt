@@ -1,0 +1,7 @@
+REFS ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 5 branch_decision_o div_sel_i expected_decision is_branch_cmp mult_sel_i
+FSEED ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 6 branch_decision_o comparison_result_o div_sel_i expected_decision is_branch_cmp mult_sel_i
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 1 branch_decision_o~>comparison_result_o
+BWD ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 6 branch_decision_o comparison_result_o div_sel_i expected_decision is_branch_cmp mult_sel_i
+FWD ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 13 branch_decision_o comparison_result_o div_sel_i ex_valid_o expected_decision {imd_val_d_o[0]} {imd_val_d_o[1]} imd_val_we_o is_branch_cmp mult_sel_i multdiv_sel multdiv_sel_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_ie_ex_assert._assert_1 6 branch_decision_o comparison_result_o div_sel_i expected_decision is_branch_cmp mult_sel_i
+UNION ie_ex 6 branch_decision_o comparison_result_o div_sel_i expected_decision is_branch_cmp mult_sel_i

@@ -1,0 +1,8 @@
+# Keep tool scripts LF so they run with JasperGold on Linux regardless of a
+# Windows checkout with core.autocrlf=true; these overrides make
+# git archive and checkout emit LF for everything JasperGold or bash executes.
+*.sh   text eol=lf
+*.tcl  text eol=lf
+*.py   text eol=lf
+*.sv   text eol=lf
+*.svh  text eol=lf

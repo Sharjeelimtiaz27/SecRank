@@ -1,0 +1,43 @@
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_add 4 alu_operator_ex_o {instr_rdata_i[14:12]} regops rtype
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_add 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_add 1 alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_add 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_add 6 alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_rdata_i[14:12]} regops rtype
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_add 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 8 alu_operand_a_ex_o alu_operand_b_ex_o alu_operator_ex_o {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} rf_rdata_a_i v
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 11 alu_operand_a alu_operand_a_ex_o alu_operand_b alu_operand_b_ex_o alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} rf_rdata_a_i v
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 3 alu_operand_a_ex_o~>alu_operand_a alu_operand_b_ex_o~>alu_operand_b alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 33 alu_op_a_mux_sel alu_op_a_mux_sel_o alu_op_b_mux_sel alu_op_b_mux_sel_o alu_operand_a alu_operand_a_ex_o alu_operand_b alu_operand_b_ex_o alu_operator_ex_o alu_operator_o imm_a imm_a_mux_sel_o imm_b imm_b_mux_sel imm_b_mux_sel_o imm_b_type_o imm_i_type_o imm_j_type_o imm_s_type_o imm_u_type_o instr_is_compressed_i {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} lsu_addr_incr_req_i lsu_addr_last_i pc_id_i rf_rdata_a_fwd rf_rdata_a_i rf_rdata_b_fwd rf_rdata_b_i v zimm_rs1_type_o
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 16 alu_operand_a alu_operand_a_ex_o alu_operand_b alu_operand_b_ex_o alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_i[31:20]} {instr_i[6:0]} {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} multdiv_operand_a_ex_o rf_rdata_a_fwd rf_rdata_a_i v
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_addi 12 alu_operand_a alu_operand_a_ex_o alu_operand_b alu_operand_b_ex_o alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} rf_rdata_a_fwd rf_rdata_a_i v
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_and 4 alu_operator_ex_o {instr_rdata_i[14:12]} regops rtype
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_and 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_and 1 alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_and 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_and 6 alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_rdata_i[14:12]} regops rtype
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_and 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_or 4 alu_operator_ex_o {instr_rdata_i[14:12]} regops rtype
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_or 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_or 1 alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_or 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_or 6 alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_rdata_i[14:12]} regops rtype
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_or 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 4 alu_operator_ex_o {instr_rdata_i[14:12]} regops rtype_alt
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype_alt
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 1 alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype_alt
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 6 alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_rdata_i[14:12]} regops rtype_alt
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_sub 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype_alt
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 4 alu_operator_ex_o {instr_rdata_i[14:12]} regops rtype
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 1 alu_operator_ex_o~>alu_operator_o
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 6 alu_operator_ex_o alu_operator_o {instr_i[14:12]} {instr_rdata_i[14:12]} regops rtype
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_D_xor 5 alu_operator_ex_o alu_operator_o {instr_rdata_i[14:12]} regops rtype
+REFS ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 2 id_in_ready_o lsu_req_o
+FSEED ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 3 id_in_ready_o lsu_req lsu_req_o
+ALIASFIX ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 1 lsu_req_o~>lsu_req
+BWD ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 15 controller_run_o data_req_allowed data_req_o halt_if id_fsm_q id_in_ready_o instr_executing instr_executing_spec instr_fetch_err_i instr_first_cycle instr_valid_i lsu_req lsu_req_o retain_id stall
+FWD ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 3 id_in_ready_o lsu_req lsu_req_o
+CONE ie <embedded>::ibex_id_stage.u_gc.gc_P_lsu_hold 3 id_in_ready_o lsu_req lsu_req_o
+UNION ie 18 alu_operand_a alu_operand_a_ex_o alu_operand_b alu_operand_b_ex_o alu_operator_ex_o alu_operator_o id_in_ready_o {instr_rdata_i[14:12]} {instr_rdata_i[31:20]} {instr_rdata_i[6:0]} lsu_req lsu_req_o regops rf_rdata_a_fwd rf_rdata_a_i rtype rtype_alt v

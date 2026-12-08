@@ -1,0 +1,24 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+------------------------------------------------------------------------------------------------------------------------
+       Name                                                            |    Result    |  Engine  |  Bound  |  Time    
+------------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]-------------------------------------------------------------------------------------------------------
+[1]   ibex_load_store_unit.u_spec.spec_P_lsu_issue                          cex             N             3    0.058 s      
+[2]   ibex_load_store_unit.u_spec.spec_P_lsu_issue:precondition1            covered         N             1    0.058 s      
+[3]   ibex_load_store_unit.u_spec.spec_P_obi_hold                           proven          N      Infinite    0.000 s      
+[4]   ibex_load_store_unit.u_spec.spec_P_obi_hold:precondition1             covered         Hp            1    0.066 s      
+[5]   ibex_load_store_unit.u_spec.spec_D_store_word                         proven          Hp     Infinite    0.065 s      
+[6]   ibex_load_store_unit.u_spec.spec_D_store_word:precondition1           covered         Hp            1    0.075 s      
+[7]   ibex_load_store_unit.u_spec.spec_D_load_word                          cex             N             3    0.008 s      
+[8]   ibex_load_store_unit.u_spec.spec_D_load_word:precondition1            covered         Hp            2    0.083 s      

@@ -1,0 +1,125 @@
+{
+ "session": "csr_cut_07",
+ "module": "csr",
+ "kind": "cut",
+ "cut_signal": "hart_id_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_csr_assert.hart_id_i",
+  "u_csr_fail.hart_id_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_1",
+   "s": "hart_id_i",
+   "A": "csr_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_2",
+   "s": "hart_id_i",
+   "A": "csr_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_3",
+   "s": "hart_id_i",
+   "A": "csr_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_4",
+   "s": "hart_id_i",
+   "A": "csr_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_5",
+   "s": "hart_id_i",
+   "A": "csr_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_6",
+   "s": "hart_id_i",
+   "A": "csr_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_7",
+   "s": "hart_id_i",
+   "A": "csr_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_8",
+   "s": "hart_id_i",
+   "A": "csr_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_9",
+   "s": "hart_id_i",
+   "A": "csr_SEC_9"
+  },
+  {
+   "name": "sapc_q2_00010",
+   "q": "Q2",
+   "src": "u_csr_fail.hart_id_i",
+   "dst": "u_csr_fail.fail_csr_SEC_10",
+   "s": "hart_id_i",
+   "A": "csr_SEC_10"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "hart_id_i",
+   "dst": "u_csr_assert.hart_id_i",
+   "s": "hart_id_i",
+   "i": "hart_id_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "hart_id_i",
+   "dst": "u_csr_fail.hart_id_i",
+   "s": "hart_id_i",
+   "i": "hart_id_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/csr/csr_cut_07_results.txt",
+ "fpv_assertions": [
+  "csr_SEC_1",
+  "csr_SEC_2",
+  "csr_SEC_3",
+  "csr_SEC_4",
+  "csr_SEC_5",
+  "csr_SEC_6",
+  "csr_SEC_7",
+  "csr_SEC_8",
+  "csr_SEC_9",
+  "csr_SEC_10"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/csr_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

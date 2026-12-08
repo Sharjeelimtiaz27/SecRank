@@ -1,0 +1,197 @@
+{
+ "session": "eti_cut_20",
+ "module": "eti",
+ "kind": "cut",
+ "cut_signal": "irq_pending_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_gc.irq_pending_i",
+  "u_eti_assert.irq_pending_i",
+  "u_eti_fail.irq_pending_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_1",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_2",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_3",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_4",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_5",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_6",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_7",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_8",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_9",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_9"
+  },
+  {
+   "name": "sapc_q2_00010",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_10",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_10"
+  },
+  {
+   "name": "sapc_q2_00011",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_11",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_11"
+  },
+  {
+   "name": "sapc_q2_00012",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_12",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_12"
+  },
+  {
+   "name": "sapc_q2_00013",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_13",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_13"
+  },
+  {
+   "name": "sapc_q2_00014",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_14",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_14"
+  },
+  {
+   "name": "sapc_q2_00015",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_15",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_15"
+  },
+  {
+   "name": "sapc_q2_00016",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_16",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_16"
+  },
+  {
+   "name": "sapc_q2_00017",
+   "q": "Q2",
+   "src": "u_eti_fail.irq_pending_i",
+   "dst": "u_eti_fail.fail_eti_SEC_17",
+   "s": "irq_pending_i",
+   "A": "eti_SEC_17"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "u_gc.irq_pending_i",
+   "s": "irq_pending_i",
+   "i": "irq_pending_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "u_eti_assert.irq_pending_i",
+   "s": "irq_pending_i",
+   "i": "irq_pending_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "irq_pending_i",
+   "dst": "u_eti_fail.irq_pending_i",
+   "s": "irq_pending_i",
+   "i": "irq_pending_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/eti/eti_cut_20_results.txt",
+ "fpv_assertions": [
+  "eti_SEC_1",
+  "eti_SEC_2",
+  "eti_SEC_3",
+  "eti_SEC_4",
+  "eti_SEC_5",
+  "eti_SEC_6",
+  "eti_SEC_7",
+  "eti_SEC_8",
+  "eti_SEC_9",
+  "eti_SEC_10",
+  "eti_SEC_11",
+  "eti_SEC_12",
+  "eti_SEC_13",
+  "eti_SEC_14",
+  "eti_SEC_15",
+  "eti_SEC_16",
+  "eti_SEC_17"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/eti_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

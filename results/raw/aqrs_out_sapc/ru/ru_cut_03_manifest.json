@@ -1,0 +1,53 @@
+{
+ "session": "ru_cut_03",
+ "module": "ru",
+ "kind": "cut",
+ "cut_signal": "rf_wdata_id_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_ru_assert.rf_wdata_id_i",
+  "u_ru_fail.rf_wdata_id_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ru_fail.rf_wdata_id_i",
+   "dst": "u_ru_fail.fail_ru_SEC_1",
+   "s": "rf_wdata_id_i",
+   "A": "ru_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_ru_fail.rf_wdata_id_i",
+   "dst": "u_ru_fail.fail_ru_SEC_2",
+   "s": "rf_wdata_id_i",
+   "A": "ru_SEC_2"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "rf_wdata_id_i",
+   "dst": "u_ru_assert.rf_wdata_id_i",
+   "s": "rf_wdata_id_i",
+   "i": "rf_wdata_id_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "rf_wdata_id_i",
+   "dst": "u_ru_fail.rf_wdata_id_i",
+   "s": "rf_wdata_id_i",
+   "i": "rf_wdata_id_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/ru/ru_cut_03_results.txt",
+ "fpv_assertions": [
+  "ru_SEC_1",
+  "ru_SEC_2"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/ru_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

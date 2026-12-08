@@ -1,0 +1,125 @@
+{
+ "session": "csr_cut_06",
+ "module": "csr",
+ "kind": "cut",
+ "cut_signal": "debug_mode_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_csr_assert.debug_mode_i",
+  "u_csr_fail.debug_mode_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_1",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_2",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_3",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_4",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_5",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_6",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_7",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_8",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_9",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_9"
+  },
+  {
+   "name": "sapc_q2_00010",
+   "q": "Q2",
+   "src": "u_csr_fail.debug_mode_i",
+   "dst": "u_csr_fail.fail_csr_SEC_10",
+   "s": "debug_mode_i",
+   "A": "csr_SEC_10"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "debug_mode_i",
+   "dst": "u_csr_assert.debug_mode_i",
+   "s": "debug_mode_i",
+   "i": "debug_mode_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "debug_mode_i",
+   "dst": "u_csr_fail.debug_mode_i",
+   "s": "debug_mode_i",
+   "i": "debug_mode_i"
+  }
+ ],
+ "report": "results/raw/aqrs_refined_sapc/csr/csr_cut_06_results.txt",
+ "fpv_assertions": [
+  "csr_SEC_1",
+  "csr_SEC_2",
+  "csr_SEC_3",
+  "csr_SEC_4",
+  "csr_SEC_5",
+  "csr_SEC_6",
+  "csr_SEC_7",
+  "csr_SEC_8",
+  "csr_SEC_9",
+  "csr_SEC_10"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_refined/sapc/csr_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

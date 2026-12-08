@@ -1,0 +1,25 @@
+REFS do <embedded>::ibex_controller.u_do_assert._assert_1 2 debug_csr_save_o debug_mode_entering_o
+FSEED do <embedded>::ibex_controller.u_do_assert._assert_1 3 ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o
+ALIASFIX do <embedded>::ibex_controller.u_do_assert._assert_1 1 debug_mode_entering_o~>ctrl_fsm_cs
+BWD do <embedded>::ibex_controller.u_do_assert._assert_1 8 ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_entering_o debug_mode_q ebreak_into_debug priv_mode_i
+FWD do <embedded>::ibex_controller.u_do_assert._assert_1 38 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE do <embedded>::ibex_controller.u_do_assert._assert_1 4 ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o debug_mode_q
+REFS do <embedded>::ibex_controller.u_do_assert._assert_2 2 csr_restore_dret_id_o debug_mode_o
+FSEED do <embedded>::ibex_controller.u_do_assert._assert_2 3 csr_restore_dret_id_o debug_mode_o debug_mode_q
+ALIASFIX do <embedded>::ibex_controller.u_do_assert._assert_2 1 debug_mode_o~>debug_mode_q
+BWD do <embedded>::ibex_controller.u_do_assert._assert_2 12 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD do <embedded>::ibex_controller.u_do_assert._assert_2 32 csr_mtval_o csr_restore_dret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o flush_id flush_id_o halt_if handle_irq id_in_ready_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_set_o
+CONE do <embedded>::ibex_controller.u_do_assert._assert_2 4 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q
+REFS do <embedded>::ibex_controller.u_do_assert._assert_3 2 debug_mode_entering_o debug_mode_o
+FSEED do <embedded>::ibex_controller.u_do_assert._assert_3 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+ALIASFIX do <embedded>::ibex_controller.u_do_assert._assert_3 2 debug_mode_entering_o~>ctrl_fsm_cs debug_mode_o~>debug_mode_q
+BWD do <embedded>::ibex_controller.u_do_assert._assert_3 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+FWD do <embedded>::ibex_controller.u_do_assert._assert_3 47 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if handle_irq id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE do <embedded>::ibex_controller.u_do_assert._assert_3 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+REFS do <embedded>::ibex_controller.u_do_assert._assert_4 2 csr_restore_dret_id_o debug_mode_o
+FSEED do <embedded>::ibex_controller.u_do_assert._assert_4 3 csr_restore_dret_id_o debug_mode_o debug_mode_q
+ALIASFIX do <embedded>::ibex_controller.u_do_assert._assert_4 1 debug_mode_o~>debug_mode_q
+BWD do <embedded>::ibex_controller.u_do_assert._assert_4 12 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD do <embedded>::ibex_controller.u_do_assert._assert_4 32 csr_mtval_o csr_restore_dret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o flush_id flush_id_o halt_if handle_irq id_in_ready_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_set_o
+CONE do <embedded>::ibex_controller.u_do_assert._assert_4 4 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q
+UNION do 6 csr_restore_dret_id_o ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o debug_mode_o debug_mode_q

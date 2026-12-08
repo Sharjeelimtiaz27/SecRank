@@ -1,0 +1,135 @@
+{
+ "note": "Security outputs O_M per logical module, read only by the two-copy miter generator metrics/aer/gen_aer.py (jasper/aer/run_aer.sh), which compares these outputs of a tampered copy against a clean copy. The reported AER uses the stopat flow instead (metrics/aer/gen_coi.py). Every port is an output of the module's JasperGold top in rtl/ibex/original.",
+ "modules": {
+  "cf": {
+   "top": "ibex_controller",
+   "O_M": [
+    "pc_set_o",
+    "pc_mux_o",
+    "exc_pc_mux_o",
+    "nt_branch_mispredict_o"
+   ]
+  },
+  "csr": {
+   "top": "ibex_cs_registers",
+   "O_M": [
+    "priv_mode_id_o",
+    "priv_mode_lsu_o",
+    "csr_rdata_o",
+    "illegal_csr_insn_o",
+    "csr_mstatus_mie_o",
+    "csr_mstatus_tw_o",
+    "csr_mepc_o",
+    "csr_mtvec_o",
+    "csr_mtval_o",
+    "csr_depc_o",
+    "csr_pmp_cfg_o",
+    "csr_pmp_addr_o",
+    "csr_pmp_mseccfg_o",
+    "debug_single_step_o",
+    "debug_ebreakm_o",
+    "debug_ebreaku_o",
+    "irq_pending_o"
+   ]
+  },
+  "do": {
+   "top": "ibex_controller",
+   "O_M": [
+    "debug_mode_o",
+    "debug_mode_entering_o",
+    "debug_cause_o",
+    "debug_csr_save_o",
+    "csr_restore_dret_id_o"
+   ]
+  },
+  "eti": {
+   "top": "ibex_controller",
+   "O_M": [
+    "exc_cause_o",
+    "csr_save_cause_o",
+    "csr_mtval_o",
+    "wb_exception_o",
+    "id_exception_o",
+    "exc_pc_mux_o",
+    "csr_save_if_o",
+    "csr_save_id_o",
+    "csr_save_wb_o",
+    "nmi_mode_o",
+    "csr_restore_mret_id_o"
+   ]
+  },
+  "ie": {
+   "top": "ibex_id_stage",
+   "O_M": [
+    "illegal_insn_o",
+    "pc_set_o",
+    "pc_mux_o",
+    "exc_cause_o",
+    "csr_access_o",
+    "csr_op_o",
+    "csr_addr_o",
+    "csr_op_en_o",
+    "csr_save_cause_o",
+    "csr_restore_mret_id_o",
+    "csr_restore_dret_id_o",
+    "debug_mode_o",
+    "lsu_req_o",
+    "lsu_we_o",
+    "rf_we_id_o",
+    "rf_waddr_id_o",
+    "rf_wdata_id_o"
+   ]
+  },
+  "ie_ex": {
+   "top": "ibex_ex_block",
+   "O_M": [
+    "branch_decision_o",
+    "branch_target_o",
+    "result_ex_o",
+    "alu_adder_result_ex_o"
+   ]
+  },
+  "ma": {
+   "top": "ibex_load_store_unit",
+   "O_M": [
+    "data_req_o",
+    "data_addr_o",
+    "data_we_o",
+    "data_be_o",
+    "data_wdata_o",
+    "lsu_rdata_o",
+    "lsu_rdata_valid_o",
+    "load_err_o",
+    "store_err_o",
+    "load_resp_intg_err_o",
+    "store_resp_intg_err_o"
+   ]
+  },
+  "mt": {
+   "top": "ibex_controller",
+   "O_M": [
+    "debug_mode_o",
+    "debug_mode_entering_o",
+    "nmi_mode_o",
+    "csr_restore_mret_id_o",
+    "csr_restore_dret_id_o",
+    "csr_save_cause_o",
+    "debug_csr_save_o"
+   ]
+  },
+  "pmp": {
+   "top": "ibex_pmp_fpv",
+   "O_M": [
+    "pmp_req_err_o"
+   ]
+  },
+  "ru": {
+   "top": "ibex_wb_stage",
+   "O_M": [
+    "rf_we_wb_o",
+    "rf_waddr_wb_o",
+    "rf_wdata_wb_o"
+   ]
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "session": "cf_cut_03",
+ "module": "cf",
+ "kind": "cut",
+ "cut_signal": "csr_mstatus_mie_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_gc.csr_mstatus_mie_i",
+  "u_cf_assert.csr_mstatus_mie_i",
+  "u_cf_fail.csr_mstatus_mie_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_1",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_2",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_3",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_3"
+  },
+  {
+   "name": "sapc_q2_00004",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_4",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_4"
+  },
+  {
+   "name": "sapc_q2_00005",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_5",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_5"
+  },
+  {
+   "name": "sapc_q2_00006",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_6",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_6"
+  },
+  {
+   "name": "sapc_q2_00007",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_7",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_7"
+  },
+  {
+   "name": "sapc_q2_00008",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_8",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_8"
+  },
+  {
+   "name": "sapc_q2_00009",
+   "q": "Q2",
+   "src": "u_cf_fail.csr_mstatus_mie_i",
+   "dst": "u_cf_fail.fail_cf_SEC_9",
+   "s": "csr_mstatus_mie_i",
+   "A": "cf_SEC_9"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "csr_mstatus_mie_i",
+   "dst": "u_gc.csr_mstatus_mie_i",
+   "s": "csr_mstatus_mie_i",
+   "i": "csr_mstatus_mie_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "csr_mstatus_mie_i",
+   "dst": "u_cf_assert.csr_mstatus_mie_i",
+   "s": "csr_mstatus_mie_i",
+   "i": "csr_mstatus_mie_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "csr_mstatus_mie_i",
+   "dst": "u_cf_fail.csr_mstatus_mie_i",
+   "s": "csr_mstatus_mie_i",
+   "i": "csr_mstatus_mie_i"
+  }
+ ],
+ "report": "results/raw/aqrs_gapclose_sapc/cf/cf_cut_03_results.txt",
+ "fpv_assertions": [
+  "cf_SEC_1",
+  "cf_SEC_2",
+  "cf_SEC_3",
+  "cf_SEC_4",
+  "cf_SEC_5",
+  "cf_SEC_6",
+  "cf_SEC_7",
+  "cf_SEC_8",
+  "cf_SEC_9"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_gapclose/sapc/cf_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

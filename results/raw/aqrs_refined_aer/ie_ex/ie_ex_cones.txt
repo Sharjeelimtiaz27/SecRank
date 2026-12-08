@@ -1,0 +1,37 @@
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 10 alu alu_operand_a_i alu_operand_b_i alu_operator_i div_sel_i mult_sel_i multdiv_result_o multdiv_sel result_ex_o result_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 8 alu alu_operand_a_i alu_operand_b_i alu_operator_i operand_a_i operand_b_i operator_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_add 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 10 alu alu_operand_a_i alu_operand_b_i alu_operator_i div_sel_i mult_sel_i multdiv_result_o multdiv_sel result_ex_o result_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 8 alu alu_operand_a_i alu_operand_b_i alu_operator_i operand_a_i operand_b_i operator_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_and 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 10 alu alu_operand_a_i alu_operand_b_i alu_operator_i div_sel_i mult_sel_i multdiv_result_o multdiv_sel result_ex_o result_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 8 alu alu_operand_a_i alu_operand_b_i alu_operator_i operand_a_i operand_b_i operator_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_or 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 10 alu alu_operand_a_i alu_operand_b_i alu_operator_i div_sel_i mult_sel_i multdiv_result_o multdiv_sel result_ex_o result_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 8 alu alu_operand_a_i alu_operand_b_i alu_operator_i operand_a_i operand_b_i operator_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_sub 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 10 alu alu_operand_a_i alu_operand_b_i alu_operator_i div_sel_i mult_sel_i multdiv_result_o multdiv_sel result_ex_o result_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 8 alu alu_operand_a_i alu_operand_b_i alu_operator_i operand_a_i operand_b_i operator_i result_ex_o
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_D_xor 5 alu alu_operand_a_i alu_operand_b_i alu_operator_i result_ex_o
+REFS ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 3 alu alu_operator_i ex_valid_o
+FSEED ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 3 alu alu_operator_i ex_valid_o
+ALIASFIX ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 0 
+BWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 8 alu alu_operator_i div_sel_i ex_valid_o imd_val_we_o mult_sel_i multdiv_sel valid_o
+FWD ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 4 alu alu_operator_i ex_valid_o operator_i
+CONE ie_ex <embedded>::ibex_ex_block.u_spec.spec_P_ex_valid 3 alu alu_operator_i ex_valid_o
+UNION ie_ex 6 alu alu_operand_a_i alu_operand_b_i alu_operator_i ex_valid_o result_ex_o

@@ -1,0 +1,54 @@
+{
+ "session": "smoke_csr_cut_input",
+ "module": "smoke",
+ "kind": "cut",
+ "cut_signal": "csr_access_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_csr_assert.csr_access_i",
+  "u_csr_fail.csr_access_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_csr_fail.csr_access_i",
+   "dst": "u_csr_fail.fail_csr_SEC_1",
+   "s": "csr_access_i",
+   "A": "csr_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_csr_fail.csr_access_i",
+   "dst": "u_csr_fail.fail_csr_SEC_2",
+   "s": "csr_access_i",
+   "A": "csr_SEC_2"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "csr_access_i",
+   "dst": "u_csr_assert.csr_access_i",
+   "s": "csr_access_i",
+   "i": "csr_access_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "csr_access_i",
+   "dst": "u_csr_fail.csr_access_i",
+   "s": "csr_access_i",
+   "i": "csr_access_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/smoke/smoke_csr_cut_input_results.txt",
+ "fpv_assertions": [
+  "csr_SEC_1",
+  "csr_SEC_2"
+ ],
+ "note": "",
+ "logical_module": "csr",
+ "tcl": "jasper/sapc/smoke_sapc.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

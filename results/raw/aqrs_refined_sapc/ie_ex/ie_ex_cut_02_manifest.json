@@ -1,0 +1,53 @@
+{
+ "session": "ie_ex_cut_02",
+ "module": "ie_ex",
+ "kind": "cut",
+ "cut_signal": "alu_operand_b_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_spec.alu_operand_b_i",
+  "u_ie_ex_assert.alu_operand_b_i",
+  "u_ie_ex_fail.alu_operand_b_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ie_ex_fail.alu_operand_b_i",
+   "dst": "u_ie_ex_fail.fail_ie_SEC_3",
+   "s": "alu_operand_b_i",
+   "A": "ie_SEC_3"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "alu_operand_b_i",
+   "dst": "u_spec.alu_operand_b_i",
+   "s": "alu_operand_b_i",
+   "i": "alu_operand_b_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "alu_operand_b_i",
+   "dst": "u_ie_ex_assert.alu_operand_b_i",
+   "s": "alu_operand_b_i",
+   "i": "alu_operand_b_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "alu_operand_b_i",
+   "dst": "u_ie_ex_fail.alu_operand_b_i",
+   "s": "alu_operand_b_i",
+   "i": "alu_operand_b_i"
+  }
+ ],
+ "report": "results/raw/aqrs_refined_sapc/ie_ex/ie_ex_cut_02_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_3"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_refined/sapc/ie_ex_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

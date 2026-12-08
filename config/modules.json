@@ -1,0 +1,428 @@
+{
+  "note": "Logical modules: RTL files in analyze order, JasperGold top, clock/reset, bind file, assertions and Trojan files, taken from the AutoTrans JasperGold scripts (inputs/bec/tcl) and bind files; NS31A IE group 3 (ie_SEC_3) was translated by hand into its own module ie_ex. Paths are relative to the repo root.",
+  "modules": {
+    "cf": {
+      "name": "Control Flow",
+      "top": "ibex_controller",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/cf_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "assertions/translated/cf_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "cf_SEC_1",
+        "cf_SEC_2",
+        "cf_SEC_3",
+        "cf_SEC_4",
+        "cf_SEC_5",
+        "cf_SEC_6",
+        "cf_SEC_7",
+        "cf_SEC_8",
+        "cf_SEC_9"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/cf_tar_log.json"
+    },
+    "csr": {
+      "name": "Control and Status Registers",
+      "top": "ibex_cs_registers",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/csr_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_csr.sv",
+        "rtl/ibex/original/ibex_counter.sv",
+        "rtl/ibex/original/ibex_cs_registers.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_csr.sv",
+        "rtl/ibex/original/ibex_counter.sv",
+        "rtl/ibex/original/ibex_cs_registers.sv",
+        "assertions/translated/csr_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "csr_SEC_1",
+        "csr_SEC_2",
+        "csr_SEC_3",
+        "csr_SEC_4",
+        "csr_SEC_5",
+        "csr_SEC_6",
+        "csr_SEC_7",
+        "csr_SEC_8",
+        "csr_SEC_9",
+        "csr_SEC_10"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_cs_registers/ibex_cs_registers_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/csr_tar_log.json"
+    },
+    "do": {
+      "name": "Debug Operation",
+      "top": "ibex_controller",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/do_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "assertions/translated/do_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "do_SEC_1",
+        "do_SEC_2",
+        "do_SEC_3",
+        "do_SEC_4"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/do_tar_log.json"
+    },
+    "eti": {
+      "name": "Exceptions, Interrupts and Traps",
+      "top": "ibex_controller",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/eti_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "assertions/translated/eti_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "eti_SEC_1",
+        "eti_SEC_2",
+        "eti_SEC_3",
+        "eti_SEC_4",
+        "eti_SEC_5",
+        "eti_SEC_6",
+        "eti_SEC_7",
+        "eti_SEC_8",
+        "eti_SEC_9",
+        "eti_SEC_10",
+        "eti_SEC_11",
+        "eti_SEC_12",
+        "eti_SEC_13",
+        "eti_SEC_14",
+        "eti_SEC_15",
+        "eti_SEC_16",
+        "eti_SEC_17"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/eti_tar_log.json"
+    },
+    "ie": {
+      "name": "Instruction Execution",
+      "top": "ibex_id_stage",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/final/ie_id_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_alu.sv",
+        "rtl/ibex/original/ibex_multdiv_fast.sv",
+        "rtl/ibex/original/ibex_multdiv_slow.sv",
+        "rtl/ibex/original/ibex_ex_block.sv",
+        "rtl/ibex/original/ibex_decoder.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "rtl/ibex/original/ibex_id_stage.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_alu.sv",
+        "rtl/ibex/original/ibex_multdiv_fast.sv",
+        "rtl/ibex/original/ibex_multdiv_slow.sv",
+        "rtl/ibex/original/ibex_ex_block.sv",
+        "rtl/ibex/original/ibex_decoder.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "rtl/ibex/original/ibex_id_stage.sv",
+        "assertions/final/ie_id_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "ie_SEC_1",
+        "ie_SEC_2"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_id_stage/ibex_id_stage_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/ie_tar_log.json",
+      "excluded_assertions": [
+        "ie_SEC_3_taken",
+        "ie_SEC_3_notaken",
+        "ie_SEC_3_excl",
+        "ie_SEC_3_jump_excl",
+        "ie_SEC_3_branch_opcode",
+        "ie_SEC_3_jump_opcode"
+      ],
+      "ns31a_groups": [
+        1,
+        2
+      ]
+    },
+    "ma": {
+      "name": "Memory Access",
+      "top": "ibex_load_store_unit",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/ma_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_load_store_unit.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_load_store_unit.sv",
+        "assertions/translated/ma_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "ma_SEC_1",
+        "ma_SEC_2",
+        "ma_SEC_3"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_load_store_unit/ibex_load_store_unit_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_load_store_unit/ibex_load_store_unit_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_load_store_unit/ibex_load_store_unit_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_load_store_unit/ibex_load_store_unit_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_load_store_unit/ibex_load_store_unit_trojan_Leak.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/ma_tar_log.json"
+    },
+    "mt": {
+      "name": "Mode Transition",
+      "top": "ibex_controller",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/mt_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_controller.sv",
+        "assertions/translated/mt_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "mt_SEC_1",
+        "mt_SEC_2",
+        "mt_SEC_3",
+        "mt_SEC_4",
+        "mt_SEC_5",
+        "mt_SEC_6",
+        "mt_SEC_7",
+        "mt_SEC_8",
+        "mt_SEC_9",
+        "mt_SEC_10"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_controller/ibex_controller_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/mt_tar_log.json"
+    },
+    "pmp": {
+      "name": "Physical Memory Protection",
+      "top": "ibex_pmp_fpv",
+      "combinational": true,
+      "clock": null,
+      "reset": null,
+      "bind_file": "assertions/fpv/pmp_fpv.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_pmp.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_pmp.sv",
+        "assertions/fpv/pmp_fpv.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "a_pmp_SEC_1",
+        "a_pmp_SEC_2",
+        "a_pmp_SEC_3",
+        "a_pmp_SEC_4",
+        "a_pmp_SEC_5",
+        "a_pmp_SEC_6",
+        "a_pmp_SEC_7",
+        "a_pmp_SEC_8",
+        "a_pmp_SEC_9",
+        "a_pmp_SEC_10"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_pmp/ibex_pmp_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_pmp/ibex_pmp_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_pmp/ibex_pmp_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_pmp/ibex_pmp_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_pmp/ibex_pmp_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/pmp_tar_log.json"
+    },
+    "ru": {
+      "name": "Register Update",
+      "top": "ibex_wb_stage",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/translated/ru_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_wb_stage.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_wb_stage.sv",
+        "assertions/translated/ru_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "ru_SEC_1",
+        "ru_SEC_2"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_wb_stage/ibex_wb_stage_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_wb_stage/ibex_wb_stage_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_wb_stage/ibex_wb_stage_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_wb_stage/ibex_wb_stage_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_wb_stage/ibex_wb_stage_trojan_Leak.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/ru_tar_log.json"
+    },
+    "ie_ex": {
+      "name": "Instruction Execution (branch comparison flag)",
+      "top": "ibex_ex_block",
+      "combinational": false,
+      "clock": "clk_i",
+      "reset": "!rst_ni",
+      "bind_file": "assertions/final/ie_ex_bind.sv",
+      "rtl_files_in_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_alu.sv",
+        "rtl/ibex/original/ibex_multdiv_fast.sv",
+        "rtl/ibex/original/ibex_multdiv_slow.sv",
+        "rtl/ibex/original/ibex_ex_block.sv"
+      ],
+      "analyze_order": [
+        "rtl/ibex/original/ibex_pkg.sv",
+        "rtl/ibex/original/ibex_alu.sv",
+        "rtl/ibex/original/ibex_multdiv_fast.sv",
+        "rtl/ibex/original/ibex_multdiv_slow.sv",
+        "rtl/ibex/original/ibex_ex_block.sv",
+        "assertions/final/ie_ex_bind.sv"
+      ],
+      "incdirs": [
+        "rtl/ibex/original",
+        "rtl/stubs"
+      ],
+      "assertions": [
+        "ie_SEC_3"
+      ],
+      "trojan_files": [
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_Availability.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_Covert.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_DoS.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_Integrity.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_Leak.sv",
+        "rtl/ibex/trojaned_security_modules/ibex_ex_block/ibex_ex_block_trojan_Privilege.sv"
+      ],
+      "bec_signal_log": "inputs/bec/tar_logs/ie_tar_log.json",
+      "ns31a_groups": [
+        3
+      ],
+      "provenance": "hand translation of NS31A IE group 3"
+    }
+  }
+}

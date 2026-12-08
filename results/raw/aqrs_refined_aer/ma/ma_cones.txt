@@ -1,0 +1,25 @@
+REFS ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 4 data_rdata_i data_rvalid_i ldw lsu_rdata_o
+FSEED ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 5 data_rdata_ext data_rdata_i data_rvalid_i ldw lsu_rdata_o
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 1 lsu_rdata_o~>data_rdata_ext
+BWD ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 13 data_rdata_ext data_rdata_i data_rvalid_i data_sign_ext_q data_type_q ldw lsu_rdata_o rdata_b_ext rdata_h_ext rdata_offset_q rdata_q {rdata_q[31:24]} rdata_w_ext
+FWD ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 33 addr_last_q addr_update data_rdata_ext data_rdata_i data_rvalid_i fcov_mis_2_en_d fcov_mis_2_en_q fcov_mis_bus_err_1_d fcov_mis_bus_err_1_q fcov_mis_rvalid_1 fcov_mis_rvalid_2 handle_misaligned_d handle_misaligned_q ldw load_err_o load_resp_intg_err_o ls_fsm_cs ls_fsm_ns lsu_err_d lsu_err_q lsu_rdata_o lsu_rdata_valid_o lsu_req_done_o lsu_resp_valid_o pmp_err_d pmp_err_q rdata_b_ext rdata_h_ext rdata_q rdata_update rdata_w_ext store_err_o store_resp_intg_err_o
+CONE ma <embedded>::ibex_load_store_unit.u_spec.spec_D_load_word 9 data_rdata_ext data_rdata_i data_rvalid_i ldw lsu_rdata_o rdata_b_ext rdata_h_ext rdata_q rdata_w_ext
+REFS ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 7 {adder_result_ex_i[1:0]} busy_o data_wdata_o lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i
+FSEED ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 9 {adder_result_ex_i[1:0]} busy_o data_wdata data_wdata_o ls_fsm_cs lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 2 busy_o~>ls_fsm_cs data_wdata_o~>data_wdata
+BWD ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 11 {adder_result_ex_i[1:0]} busy_o {data_addr[1:0]} data_offset data_wdata data_wdata_o ls_fsm_cs lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i
+FWD ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 49 {adder_result_ex_i[1:0]} addr_incr_req_o addr_last_d {addr_last_d[1:0]} addr_last_q {addr_last_q[1:0]} addr_update busy_o ctrl_update {data_addr[1:0]} data_be data_be_o data_offset data_req_o data_sign_ext_q data_type_q data_wdata data_wdata_o data_we_o data_we_q fcov_mis_2_en_d fcov_mis_2_en_q fcov_mis_bus_err_1_d fcov_mis_bus_err_1_q fcov_mis_rvalid_1 fcov_mis_rvalid_2 handle_misaligned_d handle_misaligned_q load_err_o ls_fsm_cs ls_fsm_ns lsu_err_d lsu_err_q lsu_rdata_valid_o lsu_req_done_o lsu_req_i lsu_resp_valid_o lsu_type_i lsu_wdata_i lsu_we_i perf_load_o perf_store_o pmp_err_d pmp_err_q rdata_offset_q rdata_q rdata_update split_misaligned_access store_err_o
+CONE ma <embedded>::ibex_load_store_unit.u_spec.spec_D_store_word 11 {adder_result_ex_i[1:0]} busy_o {data_addr[1:0]} data_offset data_wdata data_wdata_o ls_fsm_cs lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i
+REFS ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 3 busy_o data_req_o lsu_req_i
+FSEED ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 4 busy_o data_req_o ls_fsm_cs lsu_req_i
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 1 busy_o~>ls_fsm_cs
+BWD ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 4 busy_o data_req_o ls_fsm_cs lsu_req_i
+FWD ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 35 addr_incr_req_o addr_last_d addr_last_q addr_update busy_o ctrl_update data_req_o data_sign_ext_q data_type_q data_we_q fcov_mis_2_en_d fcov_mis_2_en_q fcov_mis_bus_err_1_d fcov_mis_bus_err_1_q fcov_mis_rvalid_1 fcov_mis_rvalid_2 handle_misaligned_d handle_misaligned_q load_err_o ls_fsm_cs ls_fsm_ns lsu_err_d lsu_err_q lsu_rdata_valid_o lsu_req_done_o lsu_req_i lsu_resp_valid_o perf_load_o perf_store_o pmp_err_d pmp_err_q rdata_offset_q rdata_q rdata_update store_err_o
+CONE ma <embedded>::ibex_load_store_unit.u_spec.spec_P_lsu_issue 4 busy_o data_req_o ls_fsm_cs lsu_req_i
+REFS ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 2 data_gnt_i data_req_o
+FSEED ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 2 data_gnt_i data_req_o
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 0 
+BWD ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 4 data_gnt_i data_req_o ls_fsm_cs lsu_req_i
+FWD ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 14 addr_last_q addr_update ctrl_update data_gnt_i data_req_o data_sign_ext_q data_type_q data_we_q handle_misaligned_d handle_misaligned_q ls_fsm_cs ls_fsm_ns lsu_req_done_o rdata_offset_q
+CONE ma <embedded>::ibex_load_store_unit.u_spec.spec_P_obi_hold 3 data_gnt_i data_req_o ls_fsm_cs
+UNION ma 22 {adder_result_ex_i[1:0]} busy_o {data_addr[1:0]} data_gnt_i data_offset data_rdata_ext data_rdata_i data_req_o data_rvalid_i data_wdata data_wdata_o ldw ls_fsm_cs lsu_rdata_o lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i rdata_b_ext rdata_h_ext rdata_q rdata_w_ext

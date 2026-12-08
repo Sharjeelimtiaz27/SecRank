@@ -1,0 +1,968 @@
+{
+ "session": "ie_ex_base",
+ "module": "ie_ex",
+ "kind": "base",
+ "cut_signal": "",
+ "cut_kind": "",
+ "stopat": [],
+ "queries": [
+  {
+   "name": "sapc_q1_00001",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "branch_decision_o",
+   "i": "alu_operator_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00002",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "branch_decision_o",
+   "i": "alu_operand_a_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00003",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "branch_decision_o",
+   "i": "alu_operand_b_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00004",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "branch_decision_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00005",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "branch_decision_o",
+   "i": "bt_a_operand_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00006",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "branch_decision_o",
+   "i": "bt_b_operand_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00007",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "branch_decision_o",
+   "i": "multdiv_operator_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00008",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "branch_decision_o",
+   "i": "mult_en_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00009",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "branch_decision_o",
+   "i": "div_en_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00010",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "branch_decision_o",
+   "i": "mult_sel_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00011",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "branch_decision_o",
+   "i": "div_sel_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00012",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "branch_decision_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00013",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "branch_decision_o",
+   "i": "multdiv_operand_a_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00014",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "branch_decision_o",
+   "i": "multdiv_operand_b_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00015",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "branch_decision_o",
+   "i": "multdiv_ready_id_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00016",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "branch_decision_o",
+   "i": "data_ind_timing_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00017",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "branch_decision_o",
+   "i": "imd_val_q_i",
+   "s": "branch_decision_o"
+  },
+  {
+   "name": "sapc_q1_00018",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "imd_val_we_o",
+   "i": "alu_operator_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00019",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "imd_val_we_o",
+   "i": "alu_operand_a_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00020",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "imd_val_we_o",
+   "i": "alu_operand_b_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00021",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "imd_val_we_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00022",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "imd_val_we_o",
+   "i": "bt_a_operand_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00023",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "imd_val_we_o",
+   "i": "bt_b_operand_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00024",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "imd_val_we_o",
+   "i": "multdiv_operator_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00025",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "imd_val_we_o",
+   "i": "mult_en_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00026",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "imd_val_we_o",
+   "i": "div_en_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00027",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "imd_val_we_o",
+   "i": "mult_sel_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00028",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "imd_val_we_o",
+   "i": "div_sel_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00029",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "imd_val_we_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00030",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "imd_val_we_o",
+   "i": "multdiv_operand_a_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00031",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "imd_val_we_o",
+   "i": "multdiv_operand_b_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00032",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "imd_val_we_o",
+   "i": "multdiv_ready_id_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00033",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "imd_val_we_o",
+   "i": "data_ind_timing_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00034",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "imd_val_we_o",
+   "i": "imd_val_q_i",
+   "s": "imd_val_we_o"
+  },
+  {
+   "name": "sapc_q1_00035",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "imd_val_d_o",
+   "i": "alu_operator_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00036",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "imd_val_d_o",
+   "i": "alu_operand_a_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00037",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "imd_val_d_o",
+   "i": "alu_operand_b_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00038",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "imd_val_d_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00039",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "imd_val_d_o",
+   "i": "bt_a_operand_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00040",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "imd_val_d_o",
+   "i": "bt_b_operand_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00041",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "imd_val_d_o",
+   "i": "multdiv_operator_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00042",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "imd_val_d_o",
+   "i": "mult_en_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00043",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "imd_val_d_o",
+   "i": "div_en_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00044",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "imd_val_d_o",
+   "i": "mult_sel_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00045",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "imd_val_d_o",
+   "i": "div_sel_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00046",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "imd_val_d_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00047",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "imd_val_d_o",
+   "i": "multdiv_operand_a_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00048",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "imd_val_d_o",
+   "i": "multdiv_operand_b_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00049",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "imd_val_d_o",
+   "i": "multdiv_ready_id_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00050",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "imd_val_d_o",
+   "i": "data_ind_timing_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00051",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "imd_val_d_o",
+   "i": "imd_val_q_i",
+   "s": "imd_val_d_o"
+  },
+  {
+   "name": "sapc_q1_00052",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "alu_operator_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00053",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "alu_operand_a_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00054",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "alu_operand_b_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00055",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00056",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "bt_a_operand_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00057",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "bt_b_operand_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00058",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "multdiv_operator_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00059",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "mult_en_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00060",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "div_en_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00061",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "mult_sel_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00062",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "div_sel_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00063",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00064",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "multdiv_operand_a_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00065",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "multdiv_operand_b_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00066",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "multdiv_ready_id_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00067",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "data_ind_timing_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00068",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "alu_adder_result_ex_o",
+   "i": "imd_val_q_i",
+   "s": "alu_adder_result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00069",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "result_ex_o",
+   "i": "alu_operator_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00070",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "result_ex_o",
+   "i": "alu_operand_a_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00071",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "result_ex_o",
+   "i": "alu_operand_b_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00072",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "result_ex_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00073",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "result_ex_o",
+   "i": "bt_a_operand_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00074",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "result_ex_o",
+   "i": "bt_b_operand_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00075",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "result_ex_o",
+   "i": "multdiv_operator_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00076",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "result_ex_o",
+   "i": "mult_en_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00077",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "result_ex_o",
+   "i": "div_en_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00078",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "result_ex_o",
+   "i": "mult_sel_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00079",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "result_ex_o",
+   "i": "div_sel_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00080",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "result_ex_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00081",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "result_ex_o",
+   "i": "multdiv_operand_a_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00082",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "result_ex_o",
+   "i": "multdiv_operand_b_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00083",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "result_ex_o",
+   "i": "multdiv_ready_id_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00084",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "result_ex_o",
+   "i": "data_ind_timing_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00085",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "result_ex_o",
+   "i": "imd_val_q_i",
+   "s": "result_ex_o"
+  },
+  {
+   "name": "sapc_q1_00086",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "branch_target_o",
+   "i": "alu_operator_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00087",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "branch_target_o",
+   "i": "alu_operand_a_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00088",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "branch_target_o",
+   "i": "alu_operand_b_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00089",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "branch_target_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00090",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "branch_target_o",
+   "i": "bt_a_operand_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00091",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "branch_target_o",
+   "i": "bt_b_operand_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00092",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "branch_target_o",
+   "i": "multdiv_operator_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00093",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "branch_target_o",
+   "i": "mult_en_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00094",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "branch_target_o",
+   "i": "div_en_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00095",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "branch_target_o",
+   "i": "mult_sel_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00096",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "branch_target_o",
+   "i": "div_sel_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00097",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "branch_target_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00098",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "branch_target_o",
+   "i": "multdiv_operand_a_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00099",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "branch_target_o",
+   "i": "multdiv_operand_b_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00100",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "branch_target_o",
+   "i": "multdiv_ready_id_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00101",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "branch_target_o",
+   "i": "data_ind_timing_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00102",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "branch_target_o",
+   "i": "imd_val_q_i",
+   "s": "branch_target_o"
+  },
+  {
+   "name": "sapc_q1_00103",
+   "q": "Q1",
+   "src": "alu_operator_i",
+   "dst": "ex_valid_o",
+   "i": "alu_operator_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00104",
+   "q": "Q1",
+   "src": "alu_operand_a_i",
+   "dst": "ex_valid_o",
+   "i": "alu_operand_a_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00105",
+   "q": "Q1",
+   "src": "alu_operand_b_i",
+   "dst": "ex_valid_o",
+   "i": "alu_operand_b_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00106",
+   "q": "Q1",
+   "src": "alu_instr_first_cycle_i",
+   "dst": "ex_valid_o",
+   "i": "alu_instr_first_cycle_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00107",
+   "q": "Q1",
+   "src": "bt_a_operand_i",
+   "dst": "ex_valid_o",
+   "i": "bt_a_operand_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00108",
+   "q": "Q1",
+   "src": "bt_b_operand_i",
+   "dst": "ex_valid_o",
+   "i": "bt_b_operand_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00109",
+   "q": "Q1",
+   "src": "multdiv_operator_i",
+   "dst": "ex_valid_o",
+   "i": "multdiv_operator_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00110",
+   "q": "Q1",
+   "src": "mult_en_i",
+   "dst": "ex_valid_o",
+   "i": "mult_en_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00111",
+   "q": "Q1",
+   "src": "div_en_i",
+   "dst": "ex_valid_o",
+   "i": "div_en_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00112",
+   "q": "Q1",
+   "src": "mult_sel_i",
+   "dst": "ex_valid_o",
+   "i": "mult_sel_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00113",
+   "q": "Q1",
+   "src": "div_sel_i",
+   "dst": "ex_valid_o",
+   "i": "div_sel_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00114",
+   "q": "Q1",
+   "src": "multdiv_signed_mode_i",
+   "dst": "ex_valid_o",
+   "i": "multdiv_signed_mode_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00115",
+   "q": "Q1",
+   "src": "multdiv_operand_a_i",
+   "dst": "ex_valid_o",
+   "i": "multdiv_operand_a_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00116",
+   "q": "Q1",
+   "src": "multdiv_operand_b_i",
+   "dst": "ex_valid_o",
+   "i": "multdiv_operand_b_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00117",
+   "q": "Q1",
+   "src": "multdiv_ready_id_i",
+   "dst": "ex_valid_o",
+   "i": "multdiv_ready_id_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00118",
+   "q": "Q1",
+   "src": "data_ind_timing_i",
+   "dst": "ex_valid_o",
+   "i": "data_ind_timing_i",
+   "s": "ex_valid_o"
+  },
+  {
+   "name": "sapc_q1_00119",
+   "q": "Q1",
+   "src": "imd_val_q_i",
+   "dst": "ex_valid_o",
+   "i": "imd_val_q_i",
+   "s": "ex_valid_o"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/ie_ex/ie_ex_base_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_3"
+ ],
+ "tcl": "jasper/aqrs_out/sapc/ie_ex_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

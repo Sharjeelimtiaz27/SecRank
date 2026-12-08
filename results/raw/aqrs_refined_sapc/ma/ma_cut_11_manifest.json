@@ -1,0 +1,71 @@
+{
+ "session": "ma_cut_11",
+ "module": "ma",
+ "kind": "cut",
+ "cut_signal": "lsu_req_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_spec.lsu_req_i",
+  "u_ma_assert.lsu_req_i",
+  "u_ma_fail.lsu_req_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ma_fail.lsu_req_i",
+   "dst": "u_ma_fail.fail_ma_SEC_1",
+   "s": "lsu_req_i",
+   "A": "ma_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_ma_fail.lsu_req_i",
+   "dst": "u_ma_fail.fail_ma_SEC_2",
+   "s": "lsu_req_i",
+   "A": "ma_SEC_2"
+  },
+  {
+   "name": "sapc_q2_00003",
+   "q": "Q2",
+   "src": "u_ma_fail.lsu_req_i",
+   "dst": "u_ma_fail.fail_ma_SEC_3",
+   "s": "lsu_req_i",
+   "A": "ma_SEC_3"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "lsu_req_i",
+   "dst": "u_spec.lsu_req_i",
+   "s": "lsu_req_i",
+   "i": "lsu_req_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "lsu_req_i",
+   "dst": "u_ma_assert.lsu_req_i",
+   "s": "lsu_req_i",
+   "i": "lsu_req_i"
+  },
+  {
+   "name": "sapc_wit_00003",
+   "q": "WIT",
+   "src": "lsu_req_i",
+   "dst": "u_ma_fail.lsu_req_i",
+   "s": "lsu_req_i",
+   "i": "lsu_req_i"
+  }
+ ],
+ "report": "results/raw/aqrs_refined_sapc/ma/ma_cut_11_results.txt",
+ "fpv_assertions": [
+  "ma_SEC_1",
+  "ma_SEC_2",
+  "ma_SEC_3"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_refined/sapc/ma_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

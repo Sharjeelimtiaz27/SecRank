@@ -1,0 +1,53 @@
+{
+ "session": "ie_cut_10",
+ "module": "ie",
+ "kind": "cut",
+ "cut_signal": "ready_wb_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_ie_assert.ready_wb_i",
+  "u_ie_fail.ready_wb_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ie_fail.ready_wb_i",
+   "dst": "u_ie_fail.fail_ie_SEC_1",
+   "s": "ready_wb_i",
+   "A": "ie_SEC_1"
+  },
+  {
+   "name": "sapc_q2_00002",
+   "q": "Q2",
+   "src": "u_ie_fail.ready_wb_i",
+   "dst": "u_ie_fail.fail_ie_SEC_2",
+   "s": "ready_wb_i",
+   "A": "ie_SEC_2"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "ready_wb_i",
+   "dst": "u_ie_assert.ready_wb_i",
+   "s": "ready_wb_i",
+   "i": "ready_wb_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "ready_wb_i",
+   "dst": "u_ie_fail.ready_wb_i",
+   "s": "ready_wb_i",
+   "i": "ready_wb_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/ie/ie_cut_10_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_1",
+  "ie_SEC_2"
+ ],
+ "note": "",
+ "tcl": "build/sapc/ie_cut_10.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

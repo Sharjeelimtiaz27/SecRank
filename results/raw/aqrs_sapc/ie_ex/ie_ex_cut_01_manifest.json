@@ -1,0 +1,44 @@
+{
+ "session": "ie_ex_cut_01",
+ "module": "ie_ex",
+ "kind": "cut",
+ "cut_signal": "alu_operand_a_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_ie_ex_assert.alu_operand_a_i",
+  "u_ie_ex_fail.alu_operand_a_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ie_ex_fail.alu_operand_a_i",
+   "dst": "u_ie_ex_fail.fail_ie_SEC_3",
+   "s": "alu_operand_a_i",
+   "A": "ie_SEC_3"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "alu_operand_a_i",
+   "dst": "u_ie_ex_assert.alu_operand_a_i",
+   "s": "alu_operand_a_i",
+   "i": "alu_operand_a_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "alu_operand_a_i",
+   "dst": "u_ie_ex_fail.alu_operand_a_i",
+   "s": "alu_operand_a_i",
+   "i": "alu_operand_a_i"
+  }
+ ],
+ "report": "results/raw/aqrs_sapc/ie_ex/ie_ex_cut_01_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_3"
+ ],
+ "note": "",
+ "tcl": "build/sapc/ie_ex_cut_01.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

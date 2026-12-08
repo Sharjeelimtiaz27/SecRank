@@ -1,0 +1,39 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+-----------------------------------------------------------------------------------------------------------------
+       Name                                                     |    Result    |  Engine  |  Bound  |  Time    
+-----------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]------------------------------------------------------------------------------------------------
+[1]   ibex_ex_block.u_ie_ex_assert._assert_1                         cex             N             1    0.002 s      
+[2]   ibex_ex_block.u_ie_ex_assert._assert_1:precondition1           covered         N             1    0.002 s      
+[3]   ibex_ex_block.u_ie_ex_assert._cover_2                          covered         N             1    0.001 s      
+[4]   ibex_ex_block.u_ie_ex_assert._cover_3                          covered         N             1    0.001 s      
+[5]   ibex_ex_block.u_ie_ex_assert._cover_4                          covered         N             1    0.001 s      
+[6]   ibex_ex_block.u_ie_ex_fail.eq_ie_SEC_3                         cex             N             1    0.001 s      
+[7]   ibex_ex_block.u_ie_ex_fail.cov_att_ie_SEC_3                    covered         N             1    0.002 s      
+[8]   ibex_ex_block.u_spec.spec_P_ex_valid                           proven          PRE    Infinite    0.000 s      
+[9]   ibex_ex_block.u_spec.spec_P_ex_valid:precondition1             covered         N             1    0.001 s      
+[10]  ibex_ex_block.u_spec.spec_D_add                                cex             N             1    0.001 s      
+[11]  ibex_ex_block.u_spec.spec_D_add:precondition1                  covered         N             1    0.001 s      
+[12]  ibex_ex_block.u_spec.spec_D_sub                                cex             N             1    0.003 s      
+[13]  ibex_ex_block.u_spec.spec_D_sub:precondition1                  covered         N             1    0.003 s      
+[14]  ibex_ex_block.u_spec.spec_D_xor                                cex             N             1    0.003 s      
+[15]  ibex_ex_block.u_spec.spec_D_xor:precondition1                  covered         N             1    0.001 s      
+[16]  ibex_ex_block.u_spec.spec_D_or                                 cex             N             1    0.003 s      
+[17]  ibex_ex_block.u_spec.spec_D_or:precondition1                   covered         N             1    0.003 s      
+[18]  ibex_ex_block.u_spec.spec_D_and                                cex             N             1    0.002 s      
+[19]  ibex_ex_block.u_spec.spec_D_and:precondition1                  covered         N             1    0.002 s      
+[20]  sapc_q2_00001                                                  cex             Ht            1    0.590 s      
+[21]  sapc_wit_00001                                                 proven          PRE    Infinite    0.000 s      
+[22]  sapc_wit_00002                                                 proven          PRE    Infinite    0.000 s      
+[23]  sapc_wit_00003                                                 proven          PRE    Infinite    0.000 s      

@@ -1,0 +1,13 @@
+REFS pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 4 all_off debug_mode_i {pmp_req_err_o[0]} {priv_mode_i[0]}
+FSEED pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 7 {access_fault_check_res[0]} all_off {debug_mode_allowed_access[0]} debug_mode_i mode {pmp_req_err_o[0]} {priv_mode_i[0]}
+ALIASFIX pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 3 all_off~>mode {pmp_req_err_o[0]!>access_fault_check_res[0]} {pmp_req_err_o[0]!>debug_mode_allowed_access[0]}
+BWD pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 7 {access_fault_check_res[0]} all_off {debug_mode_allowed_access[0]} debug_mode_i mode {pmp_req_err_o[0]} {priv_mode_i[0]}
+FWD pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 7 {access_fault_check_res[0]} all_off {debug_mode_allowed_access[0]} debug_mode_i mode {pmp_req_err_o[0]} {priv_mode_i[0]}
+CONE pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c0 7 {access_fault_check_res[0]} all_off {debug_mode_allowed_access[0]} debug_mode_i mode {pmp_req_err_o[0]} {priv_mode_i[0]}
+REFS pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 4 all_off debug_mode_i {pmp_req_err_o[1]} {priv_mode_i[1]}
+FSEED pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 7 {access_fault_check_res[1]} all_off {debug_mode_allowed_access[1]} debug_mode_i mode {pmp_req_err_o[1]} {priv_mode_i[1]}
+ALIASFIX pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 3 all_off~>mode {pmp_req_err_o[1]!>access_fault_check_res[1]} {pmp_req_err_o[1]!>debug_mode_allowed_access[1]}
+BWD pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 7 {access_fault_check_res[1]} all_off {debug_mode_allowed_access[1]} debug_mode_i mode {pmp_req_err_o[1]} {priv_mode_i[1]}
+FWD pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 7 {access_fault_check_res[1]} all_off {debug_mode_allowed_access[1]} debug_mode_i mode {pmp_req_err_o[1]} {priv_mode_i[1]}
+CONE pmp <embedded>::spec_pmp_wrap.spec_A_pmp_u_nomatch_c1 7 {access_fault_check_res[1]} all_off {debug_mode_allowed_access[1]} debug_mode_i mode {pmp_req_err_o[1]} {priv_mode_i[1]}
+UNION pmp 11 {access_fault_check_res[0]} {access_fault_check_res[1]} all_off {debug_mode_allowed_access[0]} {debug_mode_allowed_access[1]} debug_mode_i mode {pmp_req_err_o[0]} {pmp_req_err_o[1]} {priv_mode_i[0]} {priv_mode_i[1]}

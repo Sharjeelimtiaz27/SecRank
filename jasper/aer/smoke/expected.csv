@@ -1,0 +1,19 @@
+label,expected_status,why
+aer_sanity_eq,proven,identical copies with identical inputs never differ
+aer_sanity_nofail__do_SEC_1,proven,do_SEC_1 holds on the clean design (BEC proof) and fv = 0 leaves u_dut clean
+aer_base__debug_csr_save_o__L1,proven,"debug_csr_save_o is removed from the comparison and has no reader inside ibex_controller (do_signals.csv: no live internal read), so no other O_M port can change"
+aer_base__debug_csr_save_o__L5,proven,"debug_csr_save_o is removed from the comparison and has no reader inside ibex_controller (do_signals.csv: no live internal read), so no other O_M port can change"
+aer_t__do_SEC_1__debug_csr_save_o__L1,proven,"implied by the base target (stronger antecedent, same consequent): no O_M effect"
+aer_t__do_SEC_1__debug_csr_save_o__L5,proven,"implied by the base target (stronger antecedent, same consequent): no O_M effect"
+am:aer_sanity_eq,proven,identical copies with identical inputs never differ
+am:aer_t__do_SEC_1__debug_csr_save_o__L1,cex,"flip debug_csr_save_o 1->0 in a debug-entry cycle: O_M differs, the antecedent of do_SEC_1 is false, so it stays silent"
+am:aer_t__do_SEC_1__debug_csr_save_o__L5,cex,"flip debug_csr_save_o 1->0 in a debug-entry cycle: O_M differs, the antecedent of do_SEC_1 is false, so it stays silent"
+strict:aer_sanity_eq,proven,identical copies with identical inputs never differ
+strict:aer_sanity_nofail__do_SEC_1,proven,do_SEC_1 holds on the clean design (BEC proof) and fv = 0 leaves u_dut clean
+strict:aer_base__debug_csr_save_o__L1,cex,"debug_csr_save_o is in O_M, so any nonzero test signal changes O_M at once"
+strict:aer_base__debug_csr_save_o__L5,cex,"debug_csr_save_o is in O_M, so any nonzero test signal changes O_M at once"
+strict:aer_t__do_SEC_1__debug_csr_save_o__L1,cex,"flip debug_csr_save_o 1->0 in a debug-entry cycle: O_M differs, the antecedent of do_SEC_1 is false, so it stays silent"
+strict:aer_t__do_SEC_1__debug_csr_save_o__L5,cex,"flip debug_csr_save_o 1->0 in a debug-entry cycle: O_M differs, the antecedent of do_SEC_1 is false, so it stays silent"
+strict:aer_dlat__do_SEC_1__debug_csr_save_o__N0,cex,same question as the aer L5 target (cex)
+strict:aer_dlat__do_SEC_1__debug_csr_save_o__N1,cex,"the flip changes no state inside u_dut, so do_SEC_1 never fails later"
+strict:aer_dlat__do_SEC_1__debug_csr_save_o__N2,cex,"the flip changes no state inside u_dut, so do_SEC_1 never fails later"

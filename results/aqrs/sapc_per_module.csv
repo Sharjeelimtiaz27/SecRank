@@ -1,0 +1,11 @@
+module,top,n_inputs,n_security_signals,n_signals_driven,n_signals_input,n_signals_excluded,n_q1,n_q1_path,n_q1_no_path,n_q1_undecided,n_P_M,n_assertions,n_assertions_included,sapc_status,n_pairs_watched,sapc,n_pairs_undecided,sapc_min,sapc_max,n_blind_spots,n_signals_in_P_M,n_signals_watched,sapc_signal_level,n_cut_sessions,n_cut_sessions_missing,n_cut_confirmed,n_cut_failed,n_cut_unconfirmed,n_w_fpv_spv_disagree,n_eq_mismatch,w_spv_used,calibration,notes
+cf,ibex_controller,36,20,14,5,1,504,293,211,0,298,9,9,evaluated,196,0.6577,0,0.6577,0.6577,102,17,8,0.4706,19,0,17,0,0,0,0,1,passed,
+csr,ibex_cs_registers,42,9,3,6,0,126,62,64,0,68,10,10,evaluated,67,0.9853,0,0.9853,0.9853,1,9,8,0.8889,9,0,9,0,0,0,0,1,passed,
+do,ibex_controller,36,12,5,7,0,180,96,84,0,103,4,4,evaluated,96,0.9320,0,0.9320,0.9320,7,11,4,0.3636,12,0,11,0,0,0,0,1,passed,
+eti,ibex_controller,36,32,16,16,0,576,345,231,0,361,17,17,evaluated,278,0.7701,0,0.7701,0.7701,83,30,16,0.5333,32,0,30,0,0,0,0,1,passed,
+ie,ibex_id_stage,46,10,7,3,0,322,151,171,0,154,2,2,evaluated,25,0.1623,0,0.1623,0.1623,129,9,2,0.2222,10,0,9,0,0,0,0,1,passed,
+ie_ex,ibex_ex_block,17,6,1,5,0,17,11,6,0,16,1,1,evaluated,16,1.0000,0,1.0000,1.0000,0,6,6,1.0000,6,0,6,0,0,0,0,1,passed,
+ma,ibex_load_store_unit,11,15,9,6,0,99,41,58,0,47,3,3,evaluated,26,0.5532,0,0.5532,0.5532,21,14,6,0.4286,15,0,14,0,0,0,0,1,passed,
+mt,ibex_controller,36,16,10,5,1,360,217,143,0,222,10,10,evaluated,169,0.7613,0,0.7613,0.7613,53,14,7,0.5000,15,0,14,0,0,0,0,1,passed,
+pmp,ibex_pmp_fpv,7,11,11,0,0,77,28,49,0,28,10,10,evaluated,21,0.7500,0,0.7500,0.7500,7,11,8,0.7273,11,0,11,0,0,0,0,1,passed,
+ru,ibex_wb_stage,13,8,3,5,0,39,7,32,0,12,2,2,evaluated,10,0.8333,0,0.8333,0.8333,2,8,7,0.8750,8,0,8,0,0,0,0,1,passed,

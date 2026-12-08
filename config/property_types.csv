@@ -1,0 +1,69 @@
+module,top,assertion,type,rationale
+cf,ibex_controller,cf_SEC_1,FORM,reset rise -> pc_set with PC_BOOT selector (selector encoding)
+cf,ibex_controller,cf_SEC_2,FORM,pc_set only together with one of the listed cause strobes
+cf,ibex_controller,cf_SEC_3,FORM,interrupt save-cause -> pc_set with PC_EXC selector
+cf,ibex_controller,cf_SEC_4,FORM,save-cause -> pc_set with PC_EXC selector
+cf,ibex_controller,cf_SEC_5,FORM,dret restore -> pc_set with PC_DRET selector
+cf,ibex_controller,cf_SEC_6,FORM,perf_jump -> pc_set with PC_JUMP selector
+cf,ibex_controller,cf_SEC_7,FORM,PC_JUMP redirect only with a jump/branch/mispredict strobe
+cf,ibex_controller,cf_SEC_8,FORM,taken branch -> pc_set with PC_JUMP selector
+cf,ibex_controller,cf_SEC_9,FORM,mret restore -> pc_set with PC_ERET selector
+csr,ibex_cs_registers,csr_SEC_1,INVARIANT,U-mode CSR write must be flagged illegal (legality decision)
+csr,ibex_cs_registers,csr_SEC_2,INVARIANT,M-mode write to MEPC must not be flagged illegal (legality decision)
+csr,ibex_cs_registers,csr_SEC_3,DATA,mhartid read data equals hart_id_i input
+csr,ibex_cs_registers,csr_SEC_4,INVARIANT,no CSR access -> illegal flag clear (legality decision)
+csr,ibex_cs_registers,csr_SEC_5,INVARIANT,M-mode mscratch access must not be flagged illegal (legality decision)
+csr,ibex_cs_registers,csr_SEC_6,INVARIANT,marchid read equals a constant
+csr,ibex_cs_registers,csr_SEC_7,INVARIANT,reserved mie bits read as constant zero
+csr,ibex_cs_registers,csr_SEC_8,INVARIANT,write to read-only ID CSR must be flagged illegal
+csr,ibex_cs_registers,csr_SEC_9,INVARIANT,debug CSR access outside debug mode must be flagged illegal
+csr,ibex_cs_registers,csr_SEC_10,INVARIANT,U-mode access to M-mode CSRs must be flagged illegal
+do,ibex_controller,do_SEC_1,FORM,debug_csr_save only together with debug_mode_entering
+do,ibex_controller,do_SEC_2,PROGRESS,debug mode held next cycle unless dret
+do,ibex_controller,do_SEC_3,PROGRESS,entering debug -> debug mode entered next cycle
+do,ibex_controller,do_SEC_4,FORM,debug-mode exit only after a dret ($past predecessor)
+eti,ibex_controller,eti_SEC_1,INVARIANT,no antecedent; expression required always true (rule 4c)
+eti,ibex_controller,eti_SEC_2,DATA,store access fault: mtval equals lsu_addr_last_i
+eti,ibex_controller,eti_SEC_3,INVARIANT,exception cause code within a constant legal range
+eti,ibex_controller,eti_SEC_4,FORM,mret restore -> pc_set with PC_ERET selector
+eti,ibex_controller,eti_SEC_5,FORM,save-cause together with pc_set
+eti,ibex_controller,eti_SEC_6,FORM,synchronous exception -> not the IF save strobe
+eti,ibex_controller,eti_SEC_7,DATA,load access fault: mtval equals lsu_addr_last_i
+eti,ibex_controller,eti_SEC_8,FORM,mret restore -> PC_ERET selector
+eti,ibex_controller,eti_SEC_9,FORM,mret and dret restore mutually exclusive
+eti,ibex_controller,eti_SEC_10,FORM,dret restore -> pc_set with PC_DRET selector
+eti,ibex_controller,eti_SEC_11,FORM,interrupt save-cause -> IF save strobe
+eti,ibex_controller,eti_SEC_12,FORM,save strobes mutually exclusive (IF vs ID/WB)
+eti,ibex_controller,eti_SEC_13,FORM,instr access fault -> pc_set and not WB save strobe
+eti,ibex_controller,eti_SEC_14,FORM,illegal-insn cause -> pc_set and not WB save strobe
+eti,ibex_controller,eti_SEC_15,FORM,ecall cause -> pc_set and not WB save strobe
+eti,ibex_controller,eti_SEC_16,FORM,save strobes mutually exclusive (ID vs WB)
+eti,ibex_controller,eti_SEC_17,FORM,non-debug save-cause -> PC_EXC selector
+ie,ibex_id_stage,ie_SEC_1,FORM,instr_id_done only together with instr_valid (strobe co-occurrence)
+ie,ibex_id_stage,ie_SEC_2,PROGRESS,"WB instruction type held at the next cycle during a stall (value held, |=>)"
+ie_ex,ibex_ex_block,ie_SEC_3,DATA,branch decision equals the ISA comparison of the operands
+ma,ibex_load_store_unit,ma_SEC_1,DATA,full-word store: bus write data equals lsu_wdata_i
+ma,ibex_load_store_unit,ma_SEC_2,INVARIANT,valid load response -> load error and integrity error clear (access-error decision)
+ma,ibex_load_store_unit,ma_SEC_3,INVARIANT,bus address low bits fixed to constant 00
+mt,ibex_controller,mt_SEC_1,FORM,mret restore and debug entry mutually exclusive
+mt,ibex_controller,mt_SEC_2,PROGRESS,dret -> debug mode left at the next cycle (|=>)
+mt,ibex_controller,mt_SEC_3,FORM,save-cause and mret restore mutually exclusive
+mt,ibex_controller,mt_SEC_4,FORM,debug-mode entry only after debug_mode_entering ($past predecessor)
+mt,ibex_controller,mt_SEC_5,PROGRESS,"after reset, debug mode is off at the next cycle (##1, 1-bit mode flag)"
+mt,ibex_controller,mt_SEC_6,FORM,save-cause and dret restore mutually exclusive
+mt,ibex_controller,mt_SEC_7,FORM,interrupt cause only together with save-cause strobe
+mt,ibex_controller,mt_SEC_8,FORM,debug_csr_save only together with debug_mode_entering
+mt,ibex_controller,mt_SEC_9,FORM,mret and dret restore mutually exclusive
+mt,ibex_controller,mt_SEC_10,FORM,debug entry and dret restore mutually exclusive
+ru,ibex_wb_stage,ru_SEC_1,DATA,written register address equals rf_waddr_id_i (added in amendment A1)
+ru,ibex_wb_stage,ru_SEC_2,DATA,written data equals the producer's data selected by the write enables (added in amendment A1)
+pmp,ibex_pmp,a_pmp_SEC_1,INVARIANT,debug mode + DM range: ch0 access granted (permission decision)
+pmp,ibex_pmp,a_pmp_SEC_2,INVARIANT,debug mode + DM range: ch1 access granted (permission decision)
+pmp,ibex_pmp,a_pmp_SEC_3,INVARIANT,"M-mode, all regions off: ch0 granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_4,INVARIANT,"M-mode, all regions off: ch1 granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_5,INVARIANT,debug + DM range: both channels granted (permission decision)
+pmp,ibex_pmp,a_pmp_SEC_6,INVARIANT,"M-mode read, regions off: ch0 granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_7,INVARIANT,"M-mode write, regions off: ch0 granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_8,INVARIANT,"M-mode exec, regions off: ch0 granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_9,INVARIANT,"M-mode, regions off: both channels granted (permission decision)"
+pmp,ibex_pmp,a_pmp_SEC_10,INVARIANT,debug + DM range: ch0 never errors (permission decision)

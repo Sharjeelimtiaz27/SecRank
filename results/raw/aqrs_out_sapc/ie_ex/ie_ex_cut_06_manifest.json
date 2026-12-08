@@ -1,0 +1,44 @@
+{
+ "session": "ie_ex_cut_06",
+ "module": "ie_ex",
+ "kind": "cut",
+ "cut_signal": "mult_sel_i",
+ "cut_kind": "input",
+ "stopat": [
+  "u_ie_ex_assert.mult_sel_i",
+  "u_ie_ex_fail.mult_sel_i"
+ ],
+ "queries": [
+  {
+   "name": "sapc_q2_00001",
+   "q": "Q2",
+   "src": "u_ie_ex_fail.mult_sel_i",
+   "dst": "u_ie_ex_fail.fail_ie_SEC_3",
+   "s": "mult_sel_i",
+   "A": "ie_SEC_3"
+  },
+  {
+   "name": "sapc_wit_00001",
+   "q": "WIT",
+   "src": "mult_sel_i",
+   "dst": "u_ie_ex_assert.mult_sel_i",
+   "s": "mult_sel_i",
+   "i": "mult_sel_i"
+  },
+  {
+   "name": "sapc_wit_00002",
+   "q": "WIT",
+   "src": "mult_sel_i",
+   "dst": "u_ie_ex_fail.mult_sel_i",
+   "s": "mult_sel_i",
+   "i": "mult_sel_i"
+  }
+ ],
+ "report": "results/raw/aqrs_out_sapc/ie_ex/ie_ex_cut_06_results.txt",
+ "fpv_assertions": [
+  "ie_SEC_3"
+ ],
+ "note": "",
+ "tcl": "jasper/aqrs_out/sapc/ie_ex_all.tcl",
+ "generated_by": "metrics/sapc/gen_sapc.py"
+}

@@ -1,0 +1,61 @@
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_1 2 csr_restore_mret_id_o debug_mode_entering_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_1 3 csr_restore_mret_id_o ctrl_fsm_cs debug_mode_entering_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_1 1 debug_mode_entering_o~>ctrl_fsm_cs
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_1 9 csr_restore_mret_id_o ctrl_fsm_cs debug_mode_entering_o exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_1 38 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_1 4 csr_restore_mret_id_o ctrl_fsm_cs debug_mode_entering_o exc_req_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_10 2 csr_restore_dret_id_o debug_mode_entering_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_10 3 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_entering_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_10 1 debug_mode_entering_o~>ctrl_fsm_cs
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_10 11 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_entering_o dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_10 38 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_10 4 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_entering_o exc_req_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_2 2 csr_restore_dret_id_o debug_mode_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_2 3 csr_restore_dret_id_o debug_mode_o debug_mode_q
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_2 1 debug_mode_o~>debug_mode_q
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_2 12 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_2 32 csr_mtval_o csr_restore_dret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o flush_id flush_id_o halt_if handle_irq id_in_ready_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_set_o
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_2 4 csr_restore_dret_id_o ctrl_fsm_cs debug_mode_o debug_mode_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_3 2 csr_restore_mret_id_o csr_save_cause_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_3 2 csr_restore_mret_id_o csr_save_cause_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_3 0 
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_3 36 csr_mstatus_mie_i csr_restore_mret_id_o csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_3 2 csr_restore_mret_id_o csr_save_cause_o
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_3 2 csr_restore_mret_id_o csr_save_cause_o
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_4 2 debug_mode_entering_o debug_mode_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_4 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_4 2 debug_mode_entering_o~>ctrl_fsm_cs debug_mode_o~>debug_mode_q
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_4 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_4 47 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if handle_irq id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_4 4 ctrl_fsm_cs debug_mode_entering_o debug_mode_o debug_mode_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_5 1 debug_mode_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_5 2 debug_mode_o debug_mode_q
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_5 1 debug_mode_o~>debug_mode_q
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_5 2 debug_mode_o debug_mode_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_5 31 csr_mtval_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_cause_d debug_cause_q debug_csr_save_o debug_mode_d debug_mode_o debug_mode_q do_single_step_d do_single_step_q enter_debug_mode enter_debug_mode_prio_d enter_debug_mode_prio_q exc_pc_mux_o flush_id flush_id_o halt_if handle_irq id_in_ready_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_set_o
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_5 2 debug_mode_o debug_mode_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_6 2 csr_restore_dret_id_o csr_save_cause_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_6 2 csr_restore_dret_id_o csr_save_cause_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_6 0 
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_6 38 csr_mstatus_mie_i csr_restore_dret_id_o csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i dret_insn dret_insn_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q mret_insn mret_insn_i nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_6 2 csr_restore_dret_id_o csr_save_cause_o
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_6 2 csr_restore_dret_id_o csr_save_cause_o
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_7 3 csr_save_cause_o irq_ext irq_int
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_7 3 csr_save_cause_o irq_ext irq_int
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_7 0 
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_7 35 csr_mstatus_mie_i csr_save_cause_o ctrl_fsm_cs debug_ebreakm_i debug_ebreaku_i debug_mode_q debug_single_step_i ebreak_into_debug ebrk_insn ebrk_insn_i ebrk_insn_prio ecall_insn ecall_insn_i ecall_insn_prio exc_req_q handle_irq illegal_insn_prio illegal_insn_q instr_fetch_err instr_fetch_err_i instr_fetch_err_prio instr_valid_i irq_enabled irq_ext irq_int irq_nm irq_nm_ext_i irq_nm_int irq_pending_i load_err_prio load_err_q nmi_mode_q priv_mode_i store_err_prio store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_7 3 csr_save_cause_o irq_ext irq_int
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_7 3 csr_save_cause_o irq_ext irq_int
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_8 2 debug_csr_save_o debug_mode_entering_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_8 3 ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_8 1 debug_mode_entering_o~>ctrl_fsm_cs
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_8 8 ctrl_fsm_cs debug_csr_save_o debug_ebreakm_i debug_ebreaku_i debug_mode_entering_o debug_mode_q ebreak_into_debug priv_mode_i
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_8 38 controller_run_o csr_mtval_o csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o csr_save_id_o csr_save_if_o ctrl_busy_o ctrl_fsm_cs ctrl_fsm_ns debug_csr_save_o debug_mode_d debug_mode_entering_o debug_mode_q exc_pc_mux_o exc_req_d exc_req_q flush_id flush_id_o halt_if id_exception_o id_in_ready_o illegal_insn_d illegal_insn_q instr_req_o instr_valid_clear_o irq_ext irq_int lower_cause nmi_mode_d nmi_mode_q pc_mux_o pc_set_o perf_jump_o perf_tbranch_o retain_id special_req special_req_pc_change
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_8 4 ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o debug_mode_q
+REFS mt <embedded>::ibex_controller.u_mt_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+FSEED mt <embedded>::ibex_controller.u_mt_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+ALIASFIX mt <embedded>::ibex_controller.u_mt_assert._assert_9 0 
+BWD mt <embedded>::ibex_controller.u_mt_assert._assert_9 11 csr_restore_dret_id_o csr_restore_mret_id_o ctrl_fsm_cs dret_insn dret_insn_i exc_req_q instr_valid_i load_err_q mret_insn mret_insn_i store_err_q
+FWD mt <embedded>::ibex_controller.u_mt_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+CONE mt <embedded>::ibex_controller.u_mt_assert._assert_9 2 csr_restore_dret_id_o csr_restore_mret_id_o
+UNION mt 11 csr_restore_dret_id_o csr_restore_mret_id_o csr_save_cause_o ctrl_fsm_cs debug_csr_save_o debug_mode_entering_o debug_mode_o debug_mode_q exc_req_q irq_ext irq_int

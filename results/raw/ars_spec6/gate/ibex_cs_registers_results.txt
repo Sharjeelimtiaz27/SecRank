@@ -1,0 +1,27 @@
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2024.06p002 64 bits for Linux64 3.10.0-1160.21.1.el7.x86_64
+
+
+==============================================================
+RESULTS
+==============================================================
+
+--------------------------------------------------------------------------------------------------------------------
+       Name                                                        |    Result    |  Engine  |  Bound  |  Time    
+--------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]---------------------------------------------------------------------------------------------------
+[1]   ibex_cs_registers.u_spec.spec_W_mscratch                          proven          Hp     Infinite    0.148 s      
+[2]   ibex_cs_registers.u_spec.spec_W_mscratch:precondition1            covered         Hp            2    0.202 s      
+[3]   ibex_cs_registers.u_spec.spec_W_dscratch0                         proven          Hp     Infinite    0.148 s      
+[4]   ibex_cs_registers.u_spec.spec_W_dscratch0:precondition1           covered         Hp            2    0.212 s      
+[5]   ibex_cs_registers.u_spec.spec_W_dscratch1                         proven          Hp     Infinite    0.148 s      
+[6]   ibex_cs_registers.u_spec.spec_W_dscratch1:precondition1           covered         Hp            2    0.222 s      
+[7]   ibex_cs_registers.u_spec.spec_A_mepc_lsb                          proven          N      Infinite    0.001 s      
+[8]   ibex_cs_registers.u_spec.spec_A_depc_lsb                          proven          PRE    Infinite    0.000 s      
+[9]   ibex_cs_registers.u_spec.spec_A_mtvec_low                         proven          PRE    Infinite    0.000 s      
+[10]  ibex_cs_registers.u_spec.spec_A_priv_id                           proven          AM     Infinite    0.001 s      
+[11]  ibex_cs_registers.u_spec.spec_A_priv_lsu                          proven          N      Infinite    0.001 s      

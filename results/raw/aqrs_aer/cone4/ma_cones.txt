@@ -1,0 +1,19 @@
+REFS ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 5 data_be_o data_req_o data_wdata_o data_we_o lsu_wdata_i
+FSEED ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 8 data_be data_be_o data_req_o data_wdata data_wdata_o data_we_o lsu_wdata_i lsu_we_i
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 3 data_be_o~>data_be data_wdata_o~>data_wdata data_we_o~>lsu_we_i
+BWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 15 {adder_result_ex_i[1:0]} {data_addr[1:0]} data_be data_be_o data_offset data_req_o data_wdata data_wdata_o data_we_o handle_misaligned_q ls_fsm_cs lsu_req_i lsu_type_i lsu_wdata_i lsu_we_i
+FWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 11 data_be data_be_o data_req_o data_wdata data_wdata_o data_we_o data_we_q lsu_wdata_i lsu_we_i perf_load_o perf_store_o
+CONE ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_1 8 data_be data_be_o data_req_o data_wdata data_wdata_o data_we_o lsu_wdata_i lsu_we_i
+REFS ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 3 load_err_o load_resp_intg_err_o lsu_rdata_valid_o
+FSEED ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 3 load_err_o load_resp_intg_err_o lsu_rdata_valid_o
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 0 
+BWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 12 data_bus_err_i data_intg_err data_or_pmp_err data_rvalid_i data_we_q load_err_o load_resp_intg_err_o ls_fsm_cs lsu_err_q lsu_rdata_valid_o lsu_resp_valid_o pmp_err_q
+FWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 3 load_err_o load_resp_intg_err_o lsu_rdata_valid_o
+CONE ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_2 3 load_err_o load_resp_intg_err_o lsu_rdata_valid_o
+REFS ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 2 {data_addr_o[1:0]} data_req_o
+FSEED ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 3 {data_addr_o[1:0]} {data_addr_w_aligned[1:0]} data_req_o
+ALIASFIX ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 1 {data_addr_o[1:0]~>data_addr_w_aligned[1:0]}
+BWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 5 {data_addr_o[1:0]} {data_addr_w_aligned[1:0]} data_req_o ls_fsm_cs lsu_req_i
+FWD ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 5 {addr_last_d[1:0]} {addr_last_q[1:0]} {data_addr_o[1:0]} {data_addr_w_aligned[1:0]} data_req_o
+CONE ma <embedded>::ibex_load_store_unit.u_ma_assert._assert_3 3 {data_addr_o[1:0]} {data_addr_w_aligned[1:0]} data_req_o
+UNION ma 13 {data_addr_o[1:0]} {data_addr_w_aligned[1:0]} data_be data_be_o data_req_o data_wdata data_wdata_o data_we_o load_err_o load_resp_intg_err_o lsu_rdata_valid_o lsu_wdata_i lsu_we_i
