@@ -88,7 +88,7 @@ class Ranking(unittest.TestCase):
 
 
 class GapReport(unittest.TestCase):
-    """The gap report (Table II) and the gap closure after refinement (Table IV)."""
+    """The gap report (Table III) and the gap closure after refinement (Results text)."""
 
     @classmethod
     def setUpClass(cls):
@@ -155,7 +155,7 @@ class Sapc(unittest.TestCase):
 
 
 class Refinement(unittest.TestCase):
-    """Refinement and Trojan detection (Table III)."""
+    """Refinement and Trojan detection (Table IV)."""
 
     def test_detection_per_step(self):
         t = by_key(rows("results/aqrs_out/tder.csv"), "category")
